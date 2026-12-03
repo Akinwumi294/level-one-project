@@ -1,0 +1,1773 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+#navcontainer{
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    #mynav{
+        border-radius: 100px;
+        background-color: rgba(244, 251, 249, 0.668) !important;
+
+    }
+    .container-fluid{
+        #logo{
+            img{
+                width: 150px;
+            }
+        }
+        .navbar-collapse{
+            #perbus{
+                background-color: white;
+                border-radius: 30px;
+                width: 350px;
+                display: flex;
+                justify-content: center;
+                /* .dropdown-menu{
+                    .first-dropdown{
+                        display: flex;
+                        justify-content: space-between;
+                        padding: 20px;
+                    }
+                } */
+                #personal{
+                    background-color: rgb(232, 245, 233);
+                    border-radius: 30px;
+                    padding: 3px;
+                    width: 50%;
+                    font-weight: bold;
+                    transition: all 0.5s ease;
+                    #btn-icon{
+                        display: flex;
+                        justify-content: space-between;
+                    }
+                    li{
+                        padding: 15px;
+                        a{
+                            display: flex;
+                            gap: 20px;
+                        }
+                    }
+                    #personalmenu{
+                        width: 300px;
+                    }
+                }
+                #personal:hover{
+                    background-color: rgba(7, 84, 7, 0.278);
+                }
+                #business{
+                    background-color: white;
+                    border-radius: 30px;
+                    padding: 3px;
+                    width: 50%;
+                    font-weight: bold;
+                    transition: all 0.5s ease;
+                   
+                    li{
+                        padding: 15px;
+                        width: 80px;
+                        a{
+                            display: flex;
+                            gap: 20px;
+                        }
+                    }
+                    a{
+                      display: flex;
+                      gap: 20px;
+                    }
+                     #bussinessmenu{
+                        width: 300px;
+                        height: 100vh;
+                        /* 
+                        display: flex;
+                        flex-wrap: wrap;
+                        */
+                       li{
+                        a{
+                            
+                        }
+                       }
+                    }
+                    
+                }
+                #business:hover{
+                    background-color: rgba(198, 194, 194, 0.24);
+                }
+                
+            }
+            #navleft{
+                display: flex;
+                gap: 15px;
+                font-weight: bold;
+                #flag{
+                    padding: 10px;
+                    width: 130px;
+                    border-radius: 30px;
+                    background-color: white;
+                    display: flex;
+                    justify-content: center;
+                    transition: all 0.5s ease;
+                    
+                    button{
+                        font-weight: bold;
+                    }
+                    #flagdropdown{
+                        li{
+                           a{
+                            display: flex;
+                            justify-content: space-between;
+                            width: 130px;
+                            font-weight: 500;
+                            border-radius: 7px;
+                            padding: 10px;
+                           }
+                        }
+                    }
+                    
+                }
+                #flag:hover{
+                    background-color: rgba(198, 194, 194, 0.24);
+                }
+                
+                
+                #navdownload{
+                    border: none;
+                    padding: 5px 30px;
+                    width: fit-content;
+                    border-radius: 30px;
+                    font-weight: bold;
+                    color: white;
+                }
+            }
+        }
+    }
+}
+/* ----------------------------------------------nav media query-------------------------------------- */
+@media (max-width:991.2px) {
+    #navcontainer{
+        #mynav{
+            border-radius: 0;
+            .container-fluid{
+        .navbar-collapse{
+            #perbus{
+                width: 250px;
+            }
+        }
+    }
+        }
+    }
+    
+}
+/* -------------------------------------------------------------------------------------------------- */
+#sec-one{
+    .sec-one-inner{
+        padding: 20px;
+        h1{
+        font-size: 60px;
+        font-weight: bold;
+    }
+    p{
+        font-size: 20px;
+        /* width: 600px;
+        text-align: center; */
+    }
+
+    #second{
+        display: flex;
+        justify-content: center;
+        gap: 10px;
+        #firstbtn{
+            border: none;
+            padding: 12px 30px;
+            /* width: 300px; */
+            border-radius: 30px;
+            font-weight: bold;
+            color: white;
+        }
+        #secondbtn{
+            border: none;
+            padding: 12px 30px;
+            /* width: 300px; */
+            border-radius: 30px;
+            font-weight: bold;
+            background-color: white;
+            border: 1px solid grey;
+            transition: all 0.5s ease;
+        }
+        #secondbtn:hover{
+             background-color: rgba(198, 194, 194, 0.24);
+        }
+
+      
+        
+    }
+    }
+    
+}
+/* -------------------------------------media query for sec-0ne---------------------------------------------------- */
+@media (max-width:640px) {
+    #sec-one{
+        h1{
+            font-size: 40px;
+        }
+        p{
+            font-size: 17px;
+            width: 300px;
+        }
+        
+        
+    }
+}
+@media (max-width:500px) {
+    #sec-one{
+        h1{
+            font-size: 30px;
+        }
+        p{
+            font-size: 15px;
+        }
+
+    }
+    #second{
+        display: flex;
+        flex-direction: column;
+    }
+}
+/* ------------------x------------------media query for sec-0ne---------------------------x-------------------------- */
+
+#sec-two{
+    #sec-two-inner{
+        padding: 20px;
+        #downloads{
+            width: 100%;
+    }
+    }
+    
+}
+/* ------------------------------------media query for sec-two----------------------------------------------------- */
+@media (max-width:769.6px) {
+    #sec-two{
+        #sec-two-inner{
+            #apps{
+                width: 100%;
+                display: flex;
+                flex-wrap: wrap;
+                justify-content: center;
+                gap: 20px;
+            }
+            #qrcode{
+                display: none;
+            }
+        }
+    }
+}
+/* ------------------x------------------media query for sec-two---------------------------x-------------------------- */
+#sec-three{
+    #sec-three-inner{
+        padding: 20px;
+        #card{
+            width: 25%;
+            text-align: center;
+            h3{
+                color: rgb(22, 51, 0);
+                font-weight: bold;
+                font-size: 20px;
+            }
+            img{
+                width: 50px;
+                background-color: rgb(244, 251, 249, 0.668);
+                padding: 8px;
+            }
+        }
+    }
+}
+
+/* ------------------------------------media query for sec-three----------------------------------------------------- */
+@media (max-width:766.40px) {
+    #sec-three{
+        #sec-three-inner{
+            #card{
+                width: 40%;
+            }
+        }
+    }
+}
+/* ------------------------------------end of media query for sec-three----------------------------------------------------- */
+/* ----------------------------------------------------------------------------------------------------- */
+#sec-four{
+    #sec-four-inner{
+        padding: 20px;
+    }
+}
+/* ------------------------------------------end of media query for sec-three------------------------------------ */
+@media (max-width:767.2px) {
+    #sec-four{
+        #sec-four-inner{
+            padding: 20px;
+            #firstcarousel{
+                #insidefirst{
+                    #cardid{
+                        width: 100%;
+                        height: 500px;
+                    }
+                }
+            }
+        }
+}
+}
+
+/* ----------------------------------------------------------------------------------------------------- */
+#sec-five{
+    .sec-five-inner{
+        padding: 20px;
+        
+    }
+}
+/* ----------------------------------------------------------------------------------------------------- */
+#sec-six{
+    #sec-six-inner{
+       padding: 20px;
+        #details{
+            width: 50%;
+            padding-top: 130px;
+            #indetails{
+                h5{
+                    font-weight: bold;
+                }
+            }
+        }
+
+    }
+
+}
+/* -------------------------------------------media query for sec-six------------------------------------------------------ */
+@media (max-width:1071.2px) {
+    #sec-six{
+    #sec-six-inner{
+       
+        #details{
+            width: 50%;
+            /* padding: 130px 10px; */
+        }
+
+         #phone-mockup{
+            width: 50%;
+            img{
+                width: 400px;
+            }
+        }
+    }
+}
+}
+
+@media (max-width:1023.2px) {
+    #sec-six{
+    #sec-six-inner{
+       display: flex;
+       flex-direction: column;
+       align-items: center;
+        #details{
+            width: 100%;
+            padding: 20px 10px;
+            /* padding: 130px 10px; */
+        }
+
+         #phone-mockup{
+            width: 100%;
+            display: flex;
+            justify-content: center;
+            
+            img{
+                width: 400px;
+            }
+        }
+    }
+}
+}
+@media (max-width:639.2px) {
+    #sec-six{
+    #sec-six-inner{
+      
+        #details{
+            width: 100%;
+            /* display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center; */
+            #indetails{
+                display: flex;
+                flex-direction: column;
+                text-align: center;
+                p{
+                    font-size: 15px;
+                }
+                h4{
+                    font-size: 20px;
+                }
+            }
+        }
+
+         #phone-mockup{
+            width: 100%;
+            
+            
+            img{
+                width: 400px;
+            }
+        }
+    }
+}
+}
+/* ----------------------------------------------------------------------------------------------- */
+#sec-seven{
+    .sec-seven-inner{
+        padding: 20px;
+        #cardCarousel{
+        #innercaro{
+            #caroitem{
+                #carorow{
+                    #carocardparent{
+                        /* box-shadow: 1px 1px 7px rgb(198, 196, 196); */
+                        #carocard{
+                            height: 200px;
+                            #imgbox{
+                                img{
+                                width: 50px;
+                                border-radius: 50%;
+                            }
+                            }
+                        }
+                    }
+                }
+        }
+        #caroitem2{
+            #carorow2{
+                #carocardparent{
+                        #carocard{
+                            height: 200px;
+                            #imgbox{
+                                img{
+                                width: 50px;
+                                border-radius: 50%;
+                            }
+                            }
+                        }
+                    }
+            }
+        }
+
+        }
+        
+    }
+    }
+}
+/* --------------------------------------------------------------------------------------- */
+.sec-eight{
+    background-color:rgba(244, 251, 249, 0.668);
+    /* padding: 100px; */
+    border-radius: 30px;
+    .inner-eight{
+        padding: 150px;
+    }
+
+}
+
+@media (max-width:576px) {
+    .sec-eight{
+        /* padding: 70px; */
+        text-align: center;
+        .inner-eight{
+        padding: 50px;
+    }
+    }
+}
+/* ----------------------------------------------------------------------------------------- */
+footer{
+    background-color: rgb(55, 164, 119);
+    padding: 20px;
+    .foot-inner{
+        display: flex;
+        justify-content: space-between;
+        padding: 60px;
+        div{
+            width: 20%;
+        }
+        background-color: rgb(74, 184, 138);
+        .footcol1{
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            #downloadbtn{
+                width: 100%;
+                display: flex;
+                
+               img{
+                width: 120px;
+                cursor: pointer;
+               }
+            }
+            span{
+                svg{
+                    width: 30px;
+                }
+            }
+        }
+        .footcol2{
+            .footlogo1{
+                img{
+                    width: 25px;
+                }
+            }
+            .cbn-statement{
+                font-size: 5px;
+            }
+        }
+        .footlink{
+            ul{
+                list-style: none;
+                li{
+                    color: white;
+                    padding: 10px 0;
+                    a{
+                        text-decoration: none;
+                        color: white;
+                    }
+                     a:hover{
+                        text-decoration: underline;
+                        
+                    }
+                }
+            }
+        }
+    }
+}
+/* ------------------------------------------------media query for footer-------------------------------- */
+@media (max-width:1090px) {
+    footer{
+        .foot-inner{
+            display: flex;
+            flex-wrap: wrap;
+            .footcol1{
+            #downloadbtn{
+                width: 100%;
+                display: flex;
+                flex-direction: column;
+                gap: 10px;
+                
+               img{
+                width: 100px;
+                cursor: pointer;
+               }
+            }
+            /* span{
+                svg{
+                    width: 30px;
+                }
+            } */
+        }
+        }
+    }
+}
+@media (max-width:767px) {
+    footer{
+        .foot-inner{
+            display: grid;
+            flex-wrap: 1fr 1fr;
+            .footcol1{
+            #downloadbtn{
+                width: 100%;
+                
+               img{
+                width: 100px;
+                cursor: pointer;
+               }
+            }
+            /* span{
+                svg{
+                    width: 30px;
+                }
+            } */
+        }
+        }
+    }
+}
+/* -----------------------------------------------------------------end of front page---------------------------------------------------------------------- */
+/* ------------------------------------------------------------------------------------------------------------------------------------------------------- */
+/* ------------------------------------------------------------------------------------------------------------------------------------------------------- */
+/* ------------------------------------------------------------------------------------------------------------------------------------------------------- */
+/* ----------------------------------------------------------------------fairmoney business------------------------------------------------------------- */
+
+.forpagetwo{
+    .sec-one-inner{
+        h1{
+        color: rgb(22, 51, 0);
+    }
+    p{
+        font-size: 20px;
+        width: 600px;
+        text-align: center;
+        color: gray;
+    }
+
+    #second{
+       
+        #firstbtn{
+          
+            background-color: rgb(22, 51, 0);
+        }   
+    }
+    }
+    
+}
+
+/* ------------------------------------------------------------------------------------------------------------------------ */
+.forpagethree{
+    #sec-three-inner{
+        padding: 20px;
+        #card{
+            width: 25%;
+            text-align: center;
+            h3{
+                color: rgb(22, 51, 0);
+                font-weight: bold;
+                font-size: 20px;
+            }
+        
+        }
+    }
+}
+/* ---------------------------------------------------------------------------------------------------------------------------- */
+.fourpagetwo{
+    background-color:rgb(22, 51, 0) ;
+    #sec-four-inner{
+        padding: 20px;
+        color: white;
+        h1{
+            font-size: 40px;
+            font-weight: bold;
+            text-align: center;
+            max-width: 500px;
+        }
+        #bothsides{
+            background-color: rgb(232, 245, 233);
+            border-radius: 30px;
+            img{
+                border-radius: 30px;
+            }
+            #details{
+                    button{
+                        background-color: rgb(22, 51, 0);
+                        border-radius: 30px;
+                        border: none;
+                        padding: 10px;
+                        font-weight: bold;
+                        color: white;
+                    }
+                    h2{
+                        font-size: 60px;
+                        font-weight: bold;
+                        color: rgb(22, 51, 0);
+                    }
+                    p{
+                        color: gray;
+                    }
+            }
+        }
+    }
+}
+/* ------------------------------------------------------------------------------------ */
+@media (max-width:1199.2px) {
+    .fourpagetwo{
+        #sec-four-inner{
+            h1{
+                font-size: 30px;
+            }
+            #bothsides{
+                #details{
+                    h2{
+                        font-size: 30px;
+                    }
+                }
+            }
+        }
+    }
+}
+@media (max-width:767px) {
+    .fourpagetwo{
+        #sec-four-inner{
+            h1{
+                font-size: 30px;
+            }
+            #bothsides{
+                #details{
+                    h2{
+                        font-size: 40px;
+                    }
+                }
+            }
+        }
+    }
+}
+/* -------------------------------------------------------------------------------------------- */
+.fivepagetwo{
+    .sec-five-inner{
+        h1{
+            color: rgb(22, 51, 0);
+        }
+        p{
+            color: gray;
+         }
+    }
+}
+/* ------------------------------------------------------------------------------------------------ */
+.sevenfortwo{
+    .sec-seven-inner{
+        h1{
+            color: rgb(22, 51, 0);
+        }
+        p{
+            color: gray;
+        }
+    }
+}
+/* ----------------------------------------------------------------------------------------------- */
+.eightpagetwo{
+    #sec-three-inner{
+        #card{
+            svg{
+                background-color: rgb(22, 51, 0);
+                padding: 5px;
+                border-radius: 30px;
+            }
+            h1{
+                font-weight: bolder;
+                color: rgb(22, 51, 0);
+            }
+            p{
+            font-style: italic;
+            }
+        }
+    }
+}
+/* ------------------------------------------------------------------------------------- */
+@media (max-width:991.2px) {
+    .eightpagetwo{
+    #sec-three-inner{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+       
+    }
+}
+}
+/* -------------------------------------------------------------------------------------- */
+ .ninepagetwo{
+    background-color: black;
+    #bothsides{
+        padding: 10px;
+        #details{
+            width: 50%;
+            .meetowers{
+                border: 1px solid gray;
+                padding: 5px;
+                font-size: 12px;
+                width: fit-content;
+            }
+            h2{
+                font-weight: bolder;
+            }
+             .page{
+                width: 100%;
+                display: flex;
+                justify-content: center;
+            ul{
+            li{
+            a{
+                background-color: transparent;
+                color: white;
+                border-radius: 30px;
+                margin: 5px;
+            }
+            }
+            }
+        }
+
+        }
+        img{
+            width: 50%;
+        }
+       
+    }
+ }
+ /* ------------------------------------------------------------------------------------------ */
+ @media (max-width:991.2px) {
+    .ninepagetwo{
+  #bothsides{
+    #details{
+        width: 100%;
+    }
+    img{
+        width: 100%;
+    }
+  }
+}
+}
+/* --------------------------------------------------------------------------------------------- */
+.tenpagetwo{
+    .sec-ten-inner{
+        h1{
+            color: rgb(22, 51, 0);
+        }
+    }
+}
+/* --------------------------------------------------------------------------------------------- */
+.elevenpagetwo{
+    #sec-eleven-inner{
+        padding: 20px;
+        color: white;
+        #bothsides{
+            border-radius: 30px;       
+            #details{
+                padding: 10px;
+                border: 1px solid gray;
+                border-radius: 20px;
+                
+                svg{
+                    background-color: rgb(22, 51, 0);
+                    padding: 10px;
+                    border-radius: 50%;
+                }
+                .statement{
+                    padding-left: 10px;
+                }
+                h3{
+                    color: rgb(22, 51, 0);
+                    font-size: 20px;
+                    font-weight: bolder;
+                }
+                    p{
+                        color: gray;
+                    }
+            }
+        }
+    }
+}
+/* ------------------------------------------------------------------------------------------------- */
+.twelvepagetwo{
+    background-color: rgb(245, 245, 245);
+        #bothsides{
+            width: 100%;
+            .caption{
+               width: 50%;
+               display: flex;
+               flex-direction: column;
+               justify-content: center;
+               h2{
+                color: rgb(22, 51, 0);
+                font-weight: bolder;
+               } 
+               p{
+                color: rgb(22, 51, 0);
+               }
+            }
+           .formout{
+            width: 50%;
+             form{
+                background-color: white;
+                padding: 30px;
+                border-radius: 20px;
+                .phonemail{
+                    width: 100%;
+                    .phone{
+                        width: 50%;
+                    }
+                    .mail{
+                        width: 50%;
+                    }
+                }
+                .privacy{
+                    font-size: 12px;
+                    color: rgb(22, 51, 0);
+                }
+            }
+           }
+        }
+}
+/* ----------------------------------------------------------------------------------------------------- */
+@media (max-width:991.2px) {
+    .twelvepagetwo{
+    background-color: rgb(245, 245, 245);
+        #bothsides{
+            width: 100%;
+            .caption{
+               width: 100%; 
+            }
+           .formout{
+            width: 100%;
+             form{
+                background-color: white;
+                padding: 30px;
+                border-radius: 20px;
+                .phonemail{
+                    width: 100%;
+                }
+            }
+           }
+        }
+}
+}
+/* ---------------------------------------------------------------------------------------------------- */
+.thirteenpagetwo{
+    .sec-thirteen-inner{
+        .headlines{
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        button{
+            box-shadow: 1px 1px 3px gray;
+            padding: 25px;
+        }
+        .viewmore{
+            background-color:rgb(22, 51, 0);
+            color: white;
+            font-weight: bolder;
+            padding: 8px;
+            border-radius: 30px;
+        }
+    }
+}
+/* ----------------------------------------------------------------------------------------------------- */
+.fourteenpagetwo{
+    background-color: rgb(22, 51, 0) ;
+    .foot-inner{
+        background-color: rgb(22, 51, 0) ;
+    }
+}
+/* -------------------------------------------------------------------------------------------------------- */
+/* -----------------------------------------------------------------end of fairmoney business------------------------------------------------------------- */
+/* ------------------------------------------------------------------------------------------------------------------------------------------------------- */
+/* ------------------------------------------------------------------------------------------------------------------------------------------------------- */
+/* ------------------------------------------------------------------------------------------------------------------------------------------------------- */
+/* ----------------------------------------------------------------Banking-------------------------------------------------------------------------------- */
+.outbanknav{
+    margin-top: 0;
+    #banknav{
+        border-radius: 100px;
+    }
+}
+#bank-one{
+    #bank-one-inner{
+        #details{
+            h1{
+                font-size: 60px;
+                font-weight: bolder;
+            }
+            p{
+                font-size: 20px;
+            }
+        }
+    }
+}
+
+/* ------------------------------------------------------------------------------------------------------------------------------------ */
+ .bankpagetwo{
+    color: white;
+    #bothsides{
+        margin-top: 100px;
+        width: 100%;
+        #details{
+            width: 50%;
+            h2{
+                font-size: 50px;
+                font-weight: bold;
+            }
+        }
+        img{
+            width: 50%;
+
+        }
+    }
+ }
+ /* -------------------------------------------------------------- */
+@media (max-width:991.2px) {
+    .bankpagetwo{
+    #bothsides{
+        #details{
+            width: 100%;
+        }
+        img{
+            width: 100%;
+
+        }
+    }
+ }
+}
+/* ------------------------------------------------------------------------------------------------------------------------ */
+.bank-two{
+    #bank-two-inner{
+        .details{
+            h1{
+                font-size: 50px;
+                color: gray;
+                font-weight: bold;
+                span{
+                    font-style: italic;
+                    color: black;
+                }
+            }
+            p{
+                color: gray;
+                font-size: 20px;
+            }
+        }
+    }
+}
+/* ----------------------------------------------------------------------------------------------------------------------- */
+.bank-three{
+    #bank-three-inner{
+        .details{
+            position: relative;
+            h1{
+                font-size: 100px;
+                color: gray;
+                font-weight: bolder;
+                color: black;
+                span{
+                    img{
+                        z-index: 100;
+                        position: absolute;
+                        bottom: 80px;
+                    }
+                }
+            }
+            
+        }
+    }
+}
+/* ------------------------------------------------------------------------------------------------------------------- */
+@media (max-width:991.2px) {
+    .bank-three{
+    #bank-three-inner{
+        .details{
+            h1{
+                font-size: 60px;
+                span{
+                    img{
+                        z-index: 100;
+                        position: absolute;
+                        bottom: 30px;
+                        right: 50px;
+                        height: 150px;
+                    }
+                }
+            }
+            
+        }
+    }
+}
+}
+@media (max-width:767.2px) {
+    .bank-three{
+    #bank-three-inner{
+        .details{
+            h1{
+                font-size: 40px;
+                span{
+                    img{
+                        z-index: 100;
+                        position: absolute;
+                        bottom: 30px;
+                        right: 30px;
+                        height: 100px;
+                    }
+                }
+            }
+            
+        }
+    }
+}
+}
+@media (max-width:600px) {
+    .bank-three{
+    #bank-three-inner{
+        .details{
+            h1{
+                font-size: 40px;
+                span{
+                    img{
+                        display: none;
+                    }
+                }
+            }
+            
+        }
+    }
+}
+}
+/* --------------------------------------------------------------------------------------------------------- */
+.bank-four{
+    #bank-four-inner{
+        width: 100%;
+        #card{
+            background-color: rgb(237, 238, 241);
+            padding: 60px 40px;
+            width: 48%;
+
+        }
+    }
+}
+/* --------------------------------------------------------------------------------------------------------- */
+@media (max-width:600px) {
+    .bank-four{
+    #bank-four-inner{
+        width: 100%;
+        #card{
+            width: 100%;
+        }
+    }
+}
+}
+/* ----------------------------------------------------------------------------------------------------------- */
+.bank-five{
+    background-color: rgb(237, 238, 241);
+    #bank-five-inner{
+        #phone-mockup{
+            width: 50%;
+        }
+        #details{
+            width: 50%;
+            h1{
+                font-weight: bolder;
+                font-size: 50px;
+            }
+            p{
+                color: gray;
+            }
+            button{
+                width: 50%;
+            }
+        }
+    }
+}
+/* ------------------------------------------------------------------------------------------------------------ */
+@media (max-width:991.2px) {
+    .bank-five{
+        display: flex;
+        justify-content: center;
+    #bank-five-inner{
+        #phone-mockup{
+            width: 100%;
+        }
+        #details{
+            width: 100%;
+            h1{
+                font-size: 30px;
+            }
+            button{
+                width: 50%;
+            }
+        }
+    }
+}
+}
+/* -------------------------------------------------------------------------------------------------------- */
+/* -----------------------------------------------------------------end of banking business------------------------------------------------------------- */
+/* ------------------------------------------------------------------------------------------------------------------------------------------------------- */
+/* ------------------------------------------------------------------------------------------------------------------------------------------------------- */
+/* ------------------------------------------------------------------------------------------------------------------------------------------------------- */
+/* ----------------------------------------------------------------Savings-------------------------------------------------------------------------------- */
+.savingspagetwo{
+    #bothsides{   
+    #details{
+        color: white;
+        h2{
+            font-size: 70px;
+            font-weight: bolder;
+        }
+    }
+    }
+}
+/* --------------------------------------------------------------------------------------------------------------------- */
+@media (max-width:1148px) {
+    .savingspagetwo{
+    #bothsides{
+        #details{
+            h2{
+                font-size: 60px;
+            }
+        }
+        img{
+            width: 100%;
+
+        }
+    }
+ }
+}
+
+@media (max-width:1075px) {
+    .savingspagetwo{
+    #bothsides{
+        padding: 20px;
+        #details{
+            h2{
+                font-size: 50px;
+            }
+        }
+        img{
+            width: 100%;
+
+        }
+    }
+ }
+}
+@media (max-width:991.2px) {
+    .savingspagetwo{
+    #bothsides{
+        #details{
+            width: 100%;
+            button{
+                width: 100% !important;
+            }
+        }
+        img{
+            width: 100%;
+
+        }
+    }
+ }
+}
+/* ----------------------------------------------------------------------------------------------------------------------- */
+.savingspagethree{
+    #savings-three-inner{
+        #details{
+            width: 50%;
+            h2{
+                font-size: 70px;
+                font-weight: bolder;
+            }
+            .explore:hover{
+                background-color: rgb(55, 164, 119);
+            }
+        }
+        #phone-mockup{
+            width: 50%;
+        }
+    }
+}
+/* --------------------------------------------------------------------------------------------------- */
+@media (max-width:991.2px) {
+   .savingspagethree{
+    #savings-three-inner{
+        #details{
+            width: 100%;
+            .up-explore{
+                width: 25%;
+            }
+            .explore{
+                width: 50%;
+            }
+        }
+        #phone-mockup{
+            width: 100%;
+        }
+    }
+} 
+}
+/* --------------------------------------------------------------------------------------------------- */
+#savingspagefour{
+    #savings-four-inner{
+        #card{
+            padding: 10px;
+            h3{
+                font-weight: bolder;
+            }
+            svg{
+                background-color: blue;
+                padding: 10px;
+                border-radius: 30px;
+            }
+            p{
+                width: 300px;
+                font-size: 20px;
+            }
+        }
+    }
+}
+/* ------------------------------------------------------------------------------------------------------- */
+.savingspagefive{
+    background-color: rgb(243, 246, 252);
+    #savings-five-inner{
+        #phone-mockup{
+            width: 50%;
+        }
+        #details{
+            width: 50%;
+            h2{
+                font-size: 70px;
+                font-weight: bolder;
+                width: 500px;
+            }
+        }
+    }
+}
+/* ------------------------------------------------------------------------------------------------------- */
+
+@media (max-width:991.2px) {
+    .savingspagefive{
+    #savings-five-inner{
+        #phone-mockup{
+            width: 100%;
+        }
+        #details{
+            width: 100%;
+            h2{
+                font-weight: bolder;
+                width: 500px;
+            }
+        }
+    }
+}
+}
+
+@media (max-width:600px) {
+    .savingspagefive{
+    #savings-five-inner{
+        #details{
+            h2{
+                font-weight: bold;
+                font-size: 40px;
+                width: 300px;
+            }
+        }
+    }
+}
+}
+/* --------------------------------------------------------------------------------------------------------- */
+.savingspagesix{
+    #savings-five-inner{
+        #phone-mockup{
+            width: 50%;
+        }
+        #details{
+            width: 50%;
+            h2{
+                font-size: 70px;
+                font-weight: bolder;
+                width: 500px;
+            }
+        }
+    }
+}
+/* --------------------------------------------------------------------------------------------------------- */
+@media (max-width:991.2px) {
+    .savingspagesix{
+    #savings-five-inner{
+        #phone-mockup{
+            width: 100%;
+        }
+        #details{
+            width: 100%;
+            h2{
+                font-weight: bolder;
+                width: 500px;
+            }
+        }
+    }
+}
+}
+
+@media (max-width:600px) {
+    .savingspagesix{
+    #savings-five-inner{
+        #details{
+            h2{
+                font-weight: bold;
+                font-size: 40px;
+                width: 300px;
+            }
+        }
+    }
+}
+}
+/* --------------------------------------------------------------------------------------------------------- */
+#savingspageseven{
+    #savings-seven-inner{
+        table, th, td{
+        border: 1px solid rgb(213, 211, 211);
+        border-collapse: collapse;
+        padding: 30px;
+        text-align: center;
+    }
+    tr:nth-child(odd){
+        background-color: rgb(248, 250, 253);
+    }
+    table {
+        .tahead{
+        background-color: rgb(232, 240, 254);
+        th{
+            padding: 40px;
+        }
+    }
+    }
+    }
+}
+/* --------------------------------------------------------------------------------------------------------- */
+@media (max-width:991.2px) {
+    #savingspageseven{
+    #savings-seven-inner{
+         table .btn{
+            width: 100%;
+    }
+        }
+}
+}
+
+@media (max-width:740px) {
+    #savingspageseven{
+    #savings-seven-inner{
+        overflow-x: hidden;
+        table, th, td{
+        border: 1px solid rgb(213, 211, 211);
+        border-collapse: collapse;
+        padding: 15px;
+        text-align: center;
+    }
+        }
+}
+}
+ /* ------------------------------------------------------------------------------------------------------- */
+ #savingspageeight{
+    background-color: rgb(232, 237, 245);
+    #savings-eight-inner{
+        #details{
+            width: 50%;
+            .three-btns{
+                    background-color: rgb(217, 222, 232);
+                    padding: 5px;
+                    button{
+                        width: 25%;
+                    }
+                }
+            .inner-details{
+                h1{
+                    font-size: 50px;
+                    font-weight: bolder;
+                }
+                p{
+                    font-size: 18px;
+                    color: gray;
+                }
+                
+            }
+            form{
+                background-color: white;
+                padding: 50px;
+                border-radius: 30px;
+                max-width: 550px;
+                .request{
+                    background-color: rgb(59, 91, 219) !important;
+                }
+            }
+        }
+        #phone-mockup{
+            width: 50%;
+            background-color: rgb(217, 222, 232);
+            border-radius: 30px;
+            svg{
+                background-color: rgb(59, 91, 219);
+                padding: 20px;
+                border-radius: 50%;
+            }
+            p{
+                color: gray;
+                font-size: 20px;
+            }
+            h1{
+                color: rgb(59, 91, 219);
+                font-weight: bolder;
+                font-size: 70px;
+            }
+            .totaltables{
+                background-color: white;
+                padding: 30px;
+                border-radius: 30px;
+                h5{
+                    font-weight: bolder;
+                }
+            table, th, td{
+             /* border: 1px solid rgb(213, 211, 211); */
+            border-collapse: collapse;
+            padding: 10px;
+            text-align: start;
+            /* width: 400px; */
+           }
+            }
+           
+        }
+    }
+ }
+ /* --------------------------------------------------------------------------------------------------------- */
+ @media (max-width:991.2px) {
+    #savingspageeight{
+    #savings-eight-inner{
+        #details{
+            width: 100%;
+        }
+        #phone-mockup{
+            width: 100%;
+           
+        }
+    }
+ }
+ }
+
+ @media (max-width:639.2px) {
+    #savingspageeight{
+    #savings-eight-inner{
+        padding: 10px;
+        #details{
+            width: 100%;
+            .three-btns{
+                  button{
+                        width: 30%;
+                    }
+                }
+            form{
+               .interest{
+                width: 100% !important;
+               }
+                .request{
+                    width: 100% !important;
+                }
+                .clearbtn{
+                    width: 100% !important;
+                    margin-top: 5px;
+                }
+            }
+        }
+        #phone-mockup{
+            width: 100%;
+            
+            h1{
+               font-size: 50px;
+            }
+           
+        }
+    }
+ }
+ }
+ /* ----------------------------------------------------------------------------------------------------------- */
+ .savingspagenine{
+    #savings-nine-inner{
+        #details{
+            #indetails{
+                h1{
+                    font-weight: bolder;
+                    max-width: 500px;
+                    font-size: 50px;
+                }
+                p{
+                    color: gray;
+                }
+            }
+        }
+    }
+ }
+ /* -------------------------------------------------------------------------------------------------------- */
+/* -----------------------------------------------------------------end of savings------------------------------------------------------------- */
+/* ------------------------------------------------------------------------------------------------------------------------------------------------------- */
+/* ------------------------------------------------------------------------------------------------------------------------------------------------------- */
+/* ------------------------------------------------------------------------------------------------------------------------------------------------------- */
+/* ----------------------------------------------------------------asset-finance------------------------------------------------------------------------ */
+.forpagefive{
+    .sec-one-inner{
+          h1{
+        font-weight: bolder;
+        font-size: 60px;
+    }
+    p{
+        font-size: 20px;
+        width: 600px;
+        text-align: center;
+        color: gray;
+    }
+    }
+}
+/* ----------------------------------------------------------------------------------------------------------------------------------- */
+@media (max-width:640px) {
+    .forpagefive{
+         .sec-one-inner{
+        h1{
+            font-size: 40px;
+        }
+        p{
+            font-size: 17px;
+            width: 300px;
+        }
+        
+        
+    }
+    }
+   
+}
+@media (max-width:500px) {
+    .forpagefive{
+        .sec-one-inner{
+        h1{
+            font-size: 30px;
+        }
+        p{
+            font-size: 15px;
+        }
+
+    }
+    #second{
+        display: flex;
+        flex-direction: column;
+    }
+    }
+    
+}
+/* ----------------------------------------------------------------------------------------------------------------------------------- */
+.threepagefive{
+    background-color: rgb(251, 251, 251) !important;
+    padding: 30px 100px;
+    .inner-three{
+        .toplayer{
+        background-color: rgb(229, 238, 234);
+        padding: 5px;
+        color: rgb(42, 126, 88);
+    }
+    h1{
+        font-weight: bolder;
+    }
+    .rate{
+        color: gray;
+    }
+    }
+    .three-asset-inner{
+        .detailsone{
+            table, th, td{
+                border-collapse: collapse;
+                padding: 15px;
+                text-align: start;
+                width: 100%;
+                background-color: rgb(249, 249, 249);
+                border-radius: 20px;
+            }
+        }
+        .detailstwo{
+            .formtwo{
+                background-color: rgb(240, 246, 243) !important;
+                .top{
+                    background-color: white !important;
+                    border-radius: 20px;
+                    padding: 10px;
+                }
+                table, th, td{
+                border-collapse: collapse;
+                padding: 10px;
+                text-align: start;
+                width: 100%;
+                border-radius: 20px;
+            }
+            .note{
+                background-color: rgb(216, 232, 225);
+                padding: 10px;
+                border-radius: 20px;
+            }
+            }
+        }
+    }
+    
+}
+/* --------------------------------------------------------------------------------------- */
+.fourpagefive{
+    .four-outter{
+            p{
+                color: gray;
+            }
+        }
+        .four-inner{
+            #card{
+                width: 30% !important;
+                background-color: white !important;
+                width: 30% !important;
+                box-shadow: 1px 1px 2px gray;
+                svg{
+                background-color: rgb(233, 242, 238);
+                padding: 10px;
+                border-radius: 10px;
+            }
+            }
+        }
+}
+/* ------------------------------------------------------------------------------------------- */
+@media (max-width:991.2px) {
+    .fourpagefive{
+    .four-inner{
+        display: flex;
+        #card{
+            width: 48% !important;
+            padding: 20px !important;
+        }
+    }
+}
+}
+@media (max-width:550.4px) {
+    .fourpagefive{
+    .four-inner{
+        #card{
+            width: 100% !important;
+        }
+    }
+}
+}
+/* ------------------------------------------------------------------------------------------ */
+.fivepagefive{
+    background-color: white !important;
+        #savings-eight-inner{
+            #details{
+                width: 30%;
+                /* background-color: salmon; */
+                .office-details{
+                    background-color: rgb(251, 251, 251);
+                    padding: 30px;
+                    border-radius: 20px;
+                }
+                .fairmoto{
+                    background-color: rgb(233, 242, 238);
+                    padding: 30px;
+                    border-radius: 20px;
+                }
+            }
+
+            #detailstwo{
+                width: 70%;
+            }
+        }
+}
+/* ------------------------------------------------------------------------------------------------------- */
+
+@media (max-width:991.2px) {
+    .fivepagefive{
+        #savings-eight-inner{
+            #details{
+                width: 100%;
+                .office-details{
+                }
+                .fairmoto{
+                }
+            }
+
+            #detailstwo{
+                width: 100%;
+            }
+        }
+}
+}
