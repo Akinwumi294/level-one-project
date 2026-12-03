@@ -1,0 +1,605 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="project.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+</head>
+
+<body>
+      <div class="bg-primary">
+    <div class="container-fluid  banknav" id="navcontainer">
+    <nav class="container navbar navbar-expand-lg bg-body-tertiary p-3 mt-3" id="mynav">
+      <div class="container-fluid">
+        <a class="navbar-brand" id="logo" href="#"><img src="Fairmoney-Logo.webp" alt=""></a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"
+          aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+          <ul class="navbar-nav me-auto mb-2 mb-lg-0 p-1" id="perbus">
+            <li class="nav-item dropdown" id="personal">
+              <a class="nav-link " href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false" id="btn-icon">
+                <div class="d-flex gap-1"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" height="24px"
+                    width="24px" fill="#57A69C">
+                    <path
+                      d="M9.18,10.83Q8,9.65 8,8T9.18,5.18T12,4t2.83,1.18T16,8t-1.17,2.82T12,12T9.18,10.83ZM4,20V17.2q0-0.85 0.44-1.56q0.44-0.71 1.16-1.09q1.55-0.78 3.15-1.16T12,13t3.25,0.39t3.15,1.16q0.72,0.38 1.16,1.09T20,17.2V20H4Zm2-2H18V17.2q0-0.27-0.14-0.5q-0.14-0.22-0.36-0.35q-1.35-0.68-2.72-1.01T12,15T9.23,15.34T6.5,16.35Q6.28,16.48 6.14,16.7Q6,16.93 6,17.2V18Zm7.41-8.59Q14,8.82 14,8T13.41,6.59T12,6T10.59,6.59Q10,7.18 10,8t0.59,1.41T12,10t1.41-0.59ZM12,8Zm0,10Z" />
+                  </svg><span class="text-success">Personal</span></div> <svg xmlns="http://www.w3.org/2000/svg"
+                  viewBox="0 0 24 24" height="24px" width="24px" fill="#000000">
+                  <path d="M12,15.38l-6-6l1.4-1.4L12,12.55l4.6-4.58L18,9.38l-6,6Z" />
+                </svg>
+              </a>
+              <ul class="dropdown-menu" id="personalmenu">
+                <li class="first-dropdown"><a class="dropdown-item" href="#"><img src="banking.svg" alt=""
+                      class="bg-black p-2 rounded-3"><span>Banking</span></a></li>
+                <li class="first-dropdown">
+                  <a class="dropdown-item" href="#"><img src="lending.svg" alt=""
+                      class="bg-success p-2 rounded-3"><span>Lending</span></a>
+                </li>
+                <li class="first-dropdown"><a class="dropdown-item" href="#"><img src="savings.svg" alt=""
+                      class="bg-primary p-2 rounded-3"><span>Savings</span></a></li>
+                <li class="first-dropdown"><a class="dropdown-item" href="#"><img src="blog.svg" alt=""
+                      class="bg-black p-2 rounded-3"><span>Blog</span></a></li>
+                <li class="first-dropdown"><a class="dropdown-item" href="#"><img src="about.svg" alt=""
+                      class="bg-black p-2 rounded-3"><span>About Us</span></a></li>
+                <li class="first-dropdown"><a class="dropdown-item" href="#"><img src="help$support.svg" alt=""
+                      class="bg-success p-2 rounded-3"><span>Help and Support</span></a></li>
+              </ul>
+            </li>
+
+            <li class="nav-item dropdown" id="business">
+              <a class="nav-link " href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                <div class="d-flex gap-1">
+                  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" height="24px" width="24px" fill="#57A69C">
+                    <path
+                      d="M4,21q-0.82,0-1.41-0.59T2,19V8Q2,7.18 2.59,6.59T4,6H8V4Q8,3.17 8.59,2.59T10,2h4q0.83,0 1.41,0.59T16,4V6h4q0.83,0 1.41,0.59Q22,7.18 22,8V19q0,0.82-0.59,1.41T20,21H4ZM10,6h4V4H10V6Zm10,9H15v2H9V15H4v4H20V15Zm-9,0h2V13H11v2ZM4,13H9V11h6v2h5V8H4v5Zm8,1Z" />
+                  </svg>Business
+                </div>
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" height="24px" width="24px" fill="#000000">
+                  <path d="M12,15.38l-6-6l1.4-1.4L12,12.55l4.6-4.58L18,9.38l-6,6Z" />
+                </svg>
+              </a>
+              <ul class="dropdown-menu" id="bussinessmenu">
+                <li class="first-dropdown"><a class="dropdown-item" href="#"><img src="banking.svg" alt=""
+                      class="bg-success p-2 rounded-3"><span>FairMoney-Business</span></a></li>
+                <li class="first-dropdown"><a class="dropdown-item" href="#"><img src="payment.svg" alt=""
+                      class="bg-success p-2 rounded-3"><span>Payments and POS</span></a></li>
+                <li class="first-dropdown"><a class="dropdown-item" href="#"><img src="savings.svg" alt=""
+                      class="bg-success p-2 rounded-3"><span>Business Savings</span></a></li>
+                <li class="first-dropdown"><a class="dropdown-item" href="#"><img src="about.svg" alt=""
+                      class="bg-success p-2 rounded-3"><span>About Us</span></a></li>
+                <li class="first-dropdown"><a class="dropdown-item" href="#"><img src="terms$condition.svg" alt=""
+                      class="bg-success p-2 rounded-3"><span>Terms and Condition</span></a></li>
+                <li class="first-dropdown"><a class="dropdown-item" href="#"><img src="banking.svg" alt=""
+                      class="bg-success p-2 rounded-3"><span>Business Banking</span></a></li>
+                <li class="first-dropdown"><a class="dropdown-item" href="#"><img src="business-loan.svg" alt=""
+                      class="bg-success p-2 rounded-3"><span>Business Loans</span></a></li>
+                <li class="first-dropdown"><a class="dropdown-item" href="#"><img src="blog.svg" alt=""
+                      class="bg-success p-2 rounded-3"><span>Blog</span></a></li>
+                <li class="first-dropdown"><a class="dropdown-item" href="#"><img src="help$support.svg" alt=""
+                      class="bg-success p-2 rounded-3"><span>Help and Support</span></a></li>
+              </ul>
+            </li>
+
+          </ul>
+
+          <div class="d-flex" id="navleft">
+            <div class="nav-item dropdown" id="flag">
+              <button class="nav-link" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                <img src="nigeria-flag.svg" alt=""> <span>NGN</span> <svg xmlns="http://www.w3.org/2000/svg"
+                  viewBox="0 0 24 24" height="24px" width="24px" fill="#000000">
+                  <path d="M12,15.38l-6-6l1.4-1.4L12,12.55l4.6-4.58L18,9.38l-6,6Z" />
+                </svg>
+              </button>
+              <ul class="dropdown-menu" id="flagdropdown">
+                <li><a class="dropdown-item" href="#"><img src="nigeria-flag.svg" alt=""> <span>NGN</span></a></li>
+                <li><a class="dropdown-item" href="#"><img src="uganda-flag.svg" alt=""> <span>UGA</span></a></li>
+                <li><a class="dropdown-item" href="#"><img src="zmb-flag.svg" alt=""><span>ZMB</span></a></li>
+              </ul>
+            </div>
+
+
+            <button class="btn btn-success" id="navdownload">
+              Download the app
+            </button>
+          </div>
+
+        </div>
+      </div>
+    </nav>
+  </div>
+
+  <section class="container savingspagetwo">
+            <div class="d-lg-flex" id="bothsides">
+                <div class="d-flex flex-wrap flex-column justify-content-center p-5" id="details">
+                    <h2>Grow your money with up to 20% interest</h2>
+                    <p>Flexible savings options designed to help you grow, plan, and stay in control of your money.</p>
+                    <button class="btn btn-light text-primary rounded-5 w-50">
+                        Start Saving
+                    </button>
+                </div>
+                <img src="savings-hero-phone-new-CxfV2NnG.png" alt="" class="img-fluid">
+            </div>
+        </section>
+  </div>
+    <!-- ---------------------------------------------------------------------------------------------------------------- -->
+    <section class="container-fluid mt-5 gap-2 savingspagethree">
+
+        <div class="container d-lg-flex justify-content-around align-items-center p-3" id="savings-three-inner">
+            <div class=" d-flex flex-column gap-1" id="details">
+                <button class="btn btn-primary text-light rounded-5 w-25 up-explore">
+                    FairLock
+                </button>
+                <h2>Fixed Deposits, Earn up to 20%</h2>
+                <button class="btn btn-primary text-light rounded-5 w-50 border-0 explore">
+                    Explore FairLock
+                </button>
+            </div>
+
+            <div class="" id="phone-mockup bg-primary">
+                <img src="fairlock-phone-mockup-Cs3KX-dR.png" alt="" class="img-fluid">
+            </div>
+
+        </div>
+    </section>
+    <!-- --------------------------------------------------------------------------------------------------------------- -->
+    <section class="container d-flex flex-column mt-5 gap-2" id="savingspagefour">
+
+        <div class="d-flex gap-3 justify-content-around flex-wrap p-3" id="savings-four-inner">
+
+            <div class=" card d-flex flex-column align-items-center bg-transparent border-0" id="card">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" height="45px" width="45px" fill="#FFFFFF">
+                    <path
+                        d="M5,22q-0.83,0-1.41-0.59T3,20V6Q3,5.18 3.59,4.59T5,4H6V2H8V4h8V2h2V4h1q0.83,0 1.41,0.59Q21,5.18 21,6V20q0,0.82-0.59,1.41T19,22H5Zm0-2H19V10H5V20ZM5,8H19V6H5V8ZM5,8V6V8Zm7,6q-0.42,0-0.71-0.29Q11,13.43 11,13t0.29-0.71T12,12t0.71,0.29T13,13t-0.29,0.71T12,14ZM7.29,13.71Q7,13.43 7,13t0.29-0.71T8,12t0.71,0.29T9,13T8.71,13.71T8,14q-0.42,0-0.71-0.29ZM16,14q-0.42,0-0.71-0.29Q15,13.43 15,13t0.29-0.71T16,12q0.43,0 0.71,0.29T17,13t-0.29,0.71T16,14Zm-4,4q-0.42,0-0.71-0.29Q11,17.43 11,17t0.29-0.71T12,16t0.71,0.29T13,17t-0.29,0.71T12,18ZM7.29,17.71Q7,17.43 7,17t0.29-0.71T8,16t0.71,0.29T9,17T8.71,17.71T8,18q-0.42,0-0.71-0.29ZM16,18q-0.42,0-0.71-0.29Q15,17.43 15,17t0.29-0.71T16,16q0.43,0 0.71,0.29T17,17t-0.29,0.71T16,18Z" />
+                </svg>
+                <h3>Choose Lock Duration</h3>
+                <p class=" text-secondary">Save for 7 to 365 days based on your savings goal.</p>
+            </div>
+
+            <div class="card bg-transparent border-0 d-flex flex-column align-items-center" id="card">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" height="45px" width="45px" fill="#FFFFFF">
+                    <path
+                        d="M12,21q-3.45,0-6.01-2.29Q3.43,16.43 3.05,13H5.1q0.35,2.6 2.31,4.3T12,19q2.93,0 4.96-2.04Q19,14.93 19,12q0-2.93-2.04-4.96T12,5Q10.28,5 8.78,5.8T6.25,8H9v2H3V4H5V6.35q1.28-1.6 3.11-2.47T12,3q1.88,0 3.51,0.71t2.85,1.93t1.93,2.85T21,12t-0.71,3.51t-1.93,2.85t-2.85,1.93T12,21Zm2.8-4.8L11,12.4V7h2v4.6l3.2,3.2l-1.4,1.4Z" />
+                </svg>
+                <h3>Fixed returns</h3>
+                <p class="text-secondary">Know exactly how much you'll earn from day one. No surprises.</p>
+            </div>
+
+            <div class=" card bg-transparent border-0 d-flex flex-column align-items-center" id="card">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" height="45px" width="45px" fill="#FFFFFF">
+                    <path
+                        d="M6,22q-0.82,0-1.41-0.59T4,20V10Q4,9.17 4.59,8.59T6,8H7V6Q7,3.92 8.46,2.46T12,1t3.54,1.46T17,6V8h1q0.82,0 1.41,0.59T20,10V20q0,0.82-0.59,1.41T18,22H6Zm0-2H18V10H6V20Zm7.41-3.59Q14,15.83 14,15t-0.59-1.41T12,13t-1.41,0.59Q10,14.18 10,15t0.59,1.41T12,17t1.41-0.59ZM9,8h6V6q0-1.25-0.88-2.13T12,3T9.88,3.88T9,6V8ZM6,20V10V20Z" />
+                </svg>
+                <h3>Build Discipline</h3>
+                <p class="text-secondary">Lock funds to avoid impulsive spending.</p>
+            </div>
+
+        </div>
+    </section>
+    <!-- --------------------------------------------------------------------------------------- -->
+    <section class="container-fluid d-flex  mt-5 savingspagefive">
+
+        <div class="container d-lg-flex flex-column justify-content-around align-items-center gap-2"
+            id="savings-five-inner">
+            <div class="d-lg-flex">
+                <div class="" id="phone-mockup">
+                    <img src="fairtarget-hand-phone-BOPsCDeM.png" alt="" class="img-fluid">
+                </div>
+
+                <div class=" d-flex flex-column gap-1" id="details">
+                    <button class="btn btn-primary text-light rounded-5 w-25 up-explore">
+                        FairLock
+                    </button>
+                    <h2>Save and Reach your Goals Faster</h2>
+                    <button class="btn btn-primary text-light rounded-5 w-50 border-0 explore">
+                        Explore FairLock
+                    </button>
+                </div>
+            </div>
+
+
+
+            <section class="container d-flex flex-column mt-5 gap-2" id="savingspagefour">
+
+                <div class="d-flex gap-3 justify-content-around flex-wrap p-3" id="savings-four-inner">
+
+                    <div class=" card d-flex flex-column align-items-center bg-transparent border-0" id="card">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" height="45px" width="45px"
+                            fill="#FFFFFF">
+                            <path
+                                d="M10.38,15V10.5H8.13V9h6v1.5H11.88V15h-1.5ZM2,15V10Q2,9.57 2.29,9.29T3,9H6Q6.43,9 6.71,9.29T7,10v5H5.5V13.5h-2V15H2Zm1.5-3h2V10.5h-2V12Zm12,3V10q0-0.43 0.29-0.71T16.5,9H21q0.43,0 0.71,0.29T22,10v5H20.5V10.5h-1V14H18V10.5H17V15H15.5Z" />
+                        </svg>
+                        <h3>Goal-based savings</h3>
+                        <p class=" text-secondary">Save for rent, school fees, travel, or emergencies</p>
+                    </div>
+
+                    <div class="card bg-transparent border-0 d-flex flex-column align-items-center" id="card">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" height="45px" width="45px"
+                            fill="#FFFFFF">
+                            <path
+                                d="M8,17H9.85l0.57-1.75h3.1L14.1,17H16L13,8.55H11L8,17Zm2.9-3.2L12,10.5l1.08,3.3H10.9ZM9,3V1h6V3H9ZM8.51,21.29q-1.64-0.71-2.86-1.94T3.71,16.49T3,13T3.71,9.51T5.65,6.65Q6.88,5.43 8.51,4.71T12,4q1.55,0 2.98,0.5t2.68,1.45l1.4-1.4l1.4,1.4l-1.4,1.4Q20,8.6 20.5,10.02T21,13q0,1.85-0.71,3.49t-1.94,2.86t-2.86,1.94T12,22T8.51,21.29Zm8.44-3.34Q19,15.9 19,13T16.95,8.05T12,6T7.05,8.05T5,13t2.05,4.95T12,20t4.95-2.05ZM12,13Z" />
+                        </svg>
+                        <h3>Multiple Targets</h3>
+                        <p class="text-secondary">Create and manage different goals at the same time.</p>
+                    </div>
+
+                    <div class=" card bg-transparent border-0 d-flex flex-column align-items-center" id="card">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" height="45px" width="45px"
+                            fill="#FFFFFF">
+                            <path
+                                d="M8.4,21q-2.28,0-3.84-1.56T3,15.6q0-0.95 0.33-1.85t0.92-1.63L7.8,7.85L5.38,3H18.63L16.2,7.85l3.55,4.28q0.6,0.72 0.93,1.63T21,15.6q0,2.28-1.57,3.84T15.6,21H8.4ZM12,16q-0.82,0-1.41-0.59T10,14t0.59-1.41T12,12t1.41,0.59Q14,13.18 14,14t-0.59,1.41T12,16ZM9.63,7h4.75l1-2H8.63l1,2ZM8.4,19h7.2q1.43,0 2.41-0.99T19,15.6q0-0.6-0.21-1.16T18.2,13.43L14.53,9H9.5L5.8,13.4q-0.38,0.45-0.59,1.03T5,15.6q0,1.42 0.99,2.41T8.4,19Z" />
+                        </svg>
+                        <h3>Build Discipline</h3>
+                        <p class="text-secondary">Save at your own pace. Add money anytime in amounts that work for you.
+                        </p>
+                    </div>
+
+                </div>
+            </section>
+
+        </div>
+
+
+    </section>
+    <!-- -------------------------------------------------------------------------------------------- -->
+    <section class="container-fluid d-flex mt-5 savingspagesix">
+
+        <div class="container d-lg-flex flex-column justify-content-around align-items-center gap-2"
+            id="savings-five-inner">
+            <div class="d-lg-flex align-items-center">
+
+                <div class=" d-flex flex-column gap-1" id="details">
+                    <button class="btn btn-primary text-light rounded-5 w-25 up-explore">
+                        FairLock
+                    </button>
+                    <h2>Flexible Savings, 14% Returns</h2>
+                    <button class="btn btn-primary text-light rounded-5 w-50 border-0 explore">
+                        Explore FairLock
+                    </button>
+                </div>
+
+                <div class="" id="phone-mockup">
+                    <img src="fairsave-phone-mockup-CeAmZh2m.png" alt="" class="img-fluid">
+                </div>
+            </div>
+            <section class="container d-flex flex-column mt-5 gap-2" id="savingspagefour">
+
+                <div class="d-flex gap-3 justify-content-around flex-wrap p-3" id="savings-four-inner">
+
+                    <div class=" card d-flex flex-column align-items-center bg-transparent border-0" id="card">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" height="45px" width="45px"
+                            fill="#FFFFFF">
+                            <path
+                                d="M10.38,15V10.5H8.13V9h6v1.5H11.88V15h-1.5ZM2,15V10Q2,9.57 2.29,9.29T3,9H6Q6.43,9 6.71,9.29T7,10v5H5.5V13.5h-2V15H2Zm1.5-3h2V10.5h-2V12Zm12,3V10q0-0.43 0.29-0.71T16.5,9H21q0.43,0 0.71,0.29T22,10v5H20.5V10.5h-1V14H18V10.5H17V15H15.5Z" />
+                        </svg>
+                        <h3>Withdraw Anytime</h3>
+                        <p class=" text-secondary">Access your funds whenever you need them.</p>
+                    </div>
+
+                    <div class="card bg-transparent border-0 d-flex flex-column align-items-center" id="card">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" height="45px" width="45px"
+                            fill="#FFFFFF">
+                            <path
+                                d="M8,17H9.85l0.57-1.75h3.1L14.1,17H16L13,8.55H11L8,17Zm2.9-3.2L12,10.5l1.08,3.3H10.9ZM9,3V1h6V3H9ZM8.51,21.29q-1.64-0.71-2.86-1.94T3.71,16.49T3,13T3.71,9.51T5.65,6.65Q6.88,5.43 8.51,4.71T12,4q1.55,0 2.98,0.5t2.68,1.45l1.4-1.4l1.4,1.4l-1.4,1.4Q20,8.6 20.5,10.02T21,13q0,1.85-0.71,3.49t-1.94,2.86t-2.86,1.94T12,22T8.51,21.29Zm8.44-3.34Q19,15.9 19,13T16.95,8.05T12,6T7.05,8.05T5,13t2.05,4.95T12,20t4.95-2.05ZM12,13Z" />
+                        </svg>
+                        <h3>Automatic Savings</h3>
+                        <p class="text-secondary">Set rules to save daily, weekly, or monthly.</p>
+                    </div>
+
+                    <div class=" card bg-transparent border-0 d-flex flex-column align-items-center" id="card">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" height="45px" width="45px"
+                            fill="#FFFFFF">
+                            <path
+                                d="M8.4,21q-2.28,0-3.84-1.56T3,15.6q0-0.95 0.33-1.85t0.92-1.63L7.8,7.85L5.38,3H18.63L16.2,7.85l3.55,4.28q0.6,0.72 0.93,1.63T21,15.6q0,2.28-1.57,3.84T15.6,21H8.4ZM12,16q-0.82,0-1.41-0.59T10,14t0.59-1.41T12,12t1.41,0.59Q14,13.18 14,14t-0.59,1.41T12,16ZM9.63,7h4.75l1-2H8.63l1,2ZM8.4,19h7.2q1.43,0 2.41-0.99T19,15.6q0-0.6-0.21-1.16T18.2,13.43L14.53,9H9.5L5.8,13.4q-0.38,0.45-0.59,1.03T5,15.6q0,1.42 0.99,2.41T8.4,19Z" />
+                        </svg>
+                        <h3>No Minimum Balance</h3>
+                        <p class="text-secondary">Start saving with any amount that works for you.</p>
+                    </div>
+
+                </div>
+            </section>
+
+
+
+        </div>
+
+
+    </section>
+    <!-- -------------------------------------------------------------------------------------------------------- -->
+    <section class="container-fluid d-flex flex-column mt-5 gap-2" id="savingspageseven">
+
+        <div class="container d-flex gap-3 justify-content-around flex-wrap p-3" id="savings-seven-inner">
+            <h1>All you need to know about FairMoney's savings options</h1>
+            <table>
+                <thead>
+                    <tr class="tahead">
+                        <th>Feature</th>
+                        <th>FairSave</th>
+                        <th>FairTarget</th>
+                        <th>FairLock</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Best for</td>
+                        <td>Everyday savings & emergencies</td>
+                        <td>Saving towards specific goals</td>
+                        <td>Fixed deposits & disciplined saving</td>
+                    </tr>
+                    <tr>
+                        <td>Interest rate</td>
+                        <td>Up to 14% p.a.</td>
+                        <td>Up to 20% p.a.</td>
+                        <td>Up to 20% p.a.</td>
+                    </tr>
+                    
+                    <tr>
+                        <td>Savings type</td>
+                        <td>Flexible savings</td>
+                        <td>Goal-based savings</td>
+                        <td>Fixed deposit savings</td>
+                    </tr>
+                    <tr>
+                        <td>Access to funds</td>
+                        <td>Withdraw anytime, no penalties</td>
+                        <td>Flexible access while saving</td>
+                        <td>Locked until maturity</td>
+                    </tr>
+                    <tr>
+                        <td>Savings duration</td>
+                        <td>No fixed duration</td>
+                        <td>User-defined goal duration</td>
+                        <td>7 – 365 days</td>
+                    </tr>
+                    <tr>
+                        <td>Interest payout</td>
+                        <td>Interest accrues daily</td>
+                        <td>Earns as you save</td>
+                        <td>Choose interest upfront or at maturity</td>
+                    </tr>
+                    <tr>
+                        <td>Minimum balance</td>
+                        <td>No minimum</td>
+                        <td>No minimum</td>
+                        <td>No minimum balance</td>
+                    </tr>
+                    <tr>
+                        <td>Automatic savings</td>
+                        <td>Yes (daily, weekly, monthly)</td>
+                        <td>Yes (based on plan schedule)</td>
+                        <td>No</td>
+                    </tr>
+                    <tr>
+                        <td>Multiple plans</td>
+                        <td>Single flexible account</td>
+                        <td>Multiple goals at once</td>
+                        <td>Multiple fixed deposit plans</td>
+                    </tr>
+                    <tr>
+                        <td>Discipline level</td>
+                        <td>Low</td>
+                        <td>Medium</td>
+                        <td>High</td>
+                    </tr>
+
+                    <tr>
+                        <td>Ideal use cases</td>
+                        <td>Emergency funds, short-term needs</td>
+                        <td>Rent, school fees, travel, big expenses</td>
+                        <td>Bonuses, lump sums, long-term savings</td>
+                    </tr>
+                    
+                    <tr>
+                        <td></td>
+                        <td><button class="btn btn-primary text-light rounded-5 w-lg-50 up-explore">FairLock</button></td>
+                        <td><button class="btn btn-primary text-light rounded-5 w-lg-50 up-explore">FairLock</button></td>
+                        <td><button class="btn btn-primary text-light rounded-5 w-lg-50 up-explore">FairLock</button></td>
+                    </tr>
+                    
+                </tbody>
+            </table>
+
+        </div>
+    </section>
+    <!-- -------------------------------------------------------------------------------------------------------- -->
+    <div class="container-fluid gap-2" id="savingspageeight">
+        <div class="container d-lg-flex justify-content-between gap-2 p-3" id="savings-eight-inner">
+            <div class=" d-flex flex-column align-items-center gap-5" id="details">
+                <div class="d-flex flex-column inner-details">
+                    <h1>See How Your Savings Can Grow</h1>
+                    <p>Join millions using FairMoney to borrow, save, and spend, all in one app.</p>
+                </div>
+                <div class="d-lg-flex justify-content-between rounded-5 w-100 three-btns">
+                    <button class="btn btn-dark rounded-5 p-3">FairLock</button>
+                    <button class="btn rounded-5 p-3">FairSave</button>
+                    <button class="btn rounded-5 p-3">FairTarget</button>
+                </div>
+                <form class="w-100">
+                    <p class="fw-bolder fs-3">FairLock</p>
+                    <div class="mb-3">
+                        <label for="exampleInputEmail1" class="form-label">Enter savings amount (NGN)</label>
+                        <input type="text" placeholder="1,000,000" class="form-control" id="exampleInputEmail1"
+                            aria-describedby="emailHelp">
+                    </div>
+
+                    <div class="mb-3">
+                        <div class="mb-3">
+                            <label for="phonenumber" class="form-label">Select duration</label>
+                            <select class="form-control" name="" id="">
+                                <option value="">7 days</option>
+                                <option value="">30 das</option>
+                                <option value="">60 days</option>
+                                <option value="">90 days</option>
+                                <option value="">180 days</option>
+                                <option value="">360 days</option>
+                            </select>
+                        </div>
+                    </div>
+                    <p class="p-2 w-50 rounded-5 text-center interest" style="background-color: rgb(240, 244, 255);">
+                        Interest: 20% Per annum</p>
+                    <div class="d-lg-flex gap-1"><button type="submit"
+                            class="btn btn-primary w-75 p-3 rounded-5 request">Request a call back</button>
+                        <button type="submit" class="border-0 bg-transparent w-25 p-3 rounded-5 clearbtn">Clear</button>
+                    </div>
+                </form>
+            </div>
+
+            <div class="d-flex flex-column align-items-center justify-content-around gap-5 mt-2" id="phone-mockup">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" height="80" width="80" fill="#FFFFFF">
+                    <path
+                        d="M16.71,10.71Q17,10.43 17,10q0-0.43-0.29-0.71T16,9T15.29,9.29T15,10t0.29,0.71T16,11q0.43,0 0.71-0.29ZM8,9h5V7H8V9ZM4.5,21q-0.85-2.85-1.67-5.69T2,9.5Q2,7.2 3.6,5.6T7.5,4h5q0.73-0.95 1.76-1.48T16.5,2q0.63,0 1.06,0.44T18,3.5q0,0.15-0.04,0.3T17.88,4.07q-0.1,0.27-0.19,0.56T17.55,5.22L19.83,7.5H22v6.98L19.18,15.4L17.5,21H12V19H10v2H4.5ZM6,19H8V17h6v2h2l1.55-5.15L20,13.02V9.5H19L15.5,6q0-0.5 0.06-0.96T15.75,4.1q-0.72,0.2-1.27,0.69T13.68,6H7.5Q6.05,6 5.03,7.02T4,9.5q0,2.45 0.67,4.79T6,19Zm6-7.45Z" />
+                </svg>
+                <p>Total earned</p>
+                <h1>₦ 1,200,000</h1>
+                <div class="totaltables">
+                    <h5>Savings calculations</h5>
+                    <table class="">
+                        <tr>
+                            <th>Savings amount</th>
+                            <td>₦1,000,000</td>
+                        </tr>
+                        <tr>
+                            <th>Duration</th>
+                            <td>365 Days</td>
+                        </tr>
+                        <tr>
+                            <th>Interest</th>
+                            <td>₦200,000</td>
+                        </tr>
+                        <tr>
+                            <th>Total earned</th>
+                            <td>₦1,200,000</td>
+                        </tr>
+                    </table>
+                </div>
+            </div>
+        </div>
+
+    </div>
+    <!-- -------------------------------------------------------------------------------------------------------- -->
+    <section class="container-fluid d-flex mt-5 gap-2 savingspagenine">
+
+        <div class="container d-lg-flex justify-content-around align-items-center gap-2 p-5" id="savings-nine-inner">
+            <div class="" id="phone-mockup">
+                <img src="phone-mockup.png" alt="">
+            </div>
+
+            <div class=" d-flex flex-column gap-5" id="details">
+                <div class="d-flex gap-3" id="indetails">
+                    <div class="d-flex flex-column">
+                        <h1>Start saving with FairMoney today</h1>
+                        <p>Get a live taste of what it feels like to use our product to solve various problems</p>
+                        <div class="d-lg-flex">
+                            <button class="btn text-light" id="firstbtn">
+                                <img src="google-play.svg" alt="">
+                            </button>
+                            <button class="btn text-dark" id="secondbtn">
+                                <img src="app-store.svg" alt="">
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+    <!-- -------------------------------------------------------------------------------------------------------- -->
+
+    <footer class="container-fluid">
+        <div class="container-fluid foot-inner gap-2 rounded-4">
+
+            <div class="footcol1 d-flex flex-column gap-4">
+                <a href="" class="navbar-brand"><img src="footlogo.png" alt=""><img src="footlogo1.png" alt=""></a>
+                <h4 class="fs-6 text-light">28 Pade Odanye Close, Adeniyi Jones, Ikeja, Lagos</h4>
+                <div class="d-flex">
+                    <span><svg xmlns="http://www.w3.org/2000/svg"
+                            viewBox="0 0 640 640"><!--!Font Awesome Free v7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2026 Fonticons, Inc.-->
+                            <path fill="rgb(255, 255, 255)"
+                                d="M512 96L127.9 96C110.3 96 96 110.5 96 128.3L96 511.7C96 529.5 110.3 544 127.9 544L512 544C529.6 544 544 529.5 544 511.7L544 128.3C544 110.5 529.6 96 512 96zM231.4 480L165 480L165 266.2L231.5 266.2L231.5 480L231.4 480zM198.2 160C219.5 160 236.7 177.2 236.7 198.5C236.7 219.8 219.5 237 198.2 237C176.9 237 159.7 219.8 159.7 198.5C159.7 177.2 176.9 160 198.2 160zM480.3 480L413.9 480L413.9 376C413.9 351.2 413.4 319.3 379.4 319.3C344.8 319.3 339.5 346.3 339.5 374.2L339.5 480L273.1 480L273.1 266.2L336.8 266.2L336.8 295.4L337.7 295.4C346.6 278.6 368.3 260.9 400.6 260.9C467.8 260.9 480.3 305.2 480.3 362.8L480.3 480z" />
+                        </svg></span>
+                    <span><svg xmlns="http://www.w3.org/2000/svg"
+                            viewBox="0 0 640 640"><!--!Font Awesome Free v7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2026 Fonticons, Inc.-->
+                            <path fill="rgb(255, 255, 255)"
+                                d="M576 320C576 178.6 461.4 64 320 64C178.6 64 64 178.6 64 320C64 440 146.7 540.8 258.2 568.5L258.2 398.2L205.4 398.2L205.4 320L258.2 320L258.2 286.3C258.2 199.2 297.6 158.8 383.2 158.8C399.4 158.8 427.4 162 438.9 165.2L438.9 236C432.9 235.4 422.4 235 409.3 235C367.3 235 351.1 250.9 351.1 292.2L351.1 320L434.7 320L420.3 398.2L351 398.2L351 574.1C477.8 558.8 576 450.9 576 320z" />
+                        </svg></span>
+                    <span><svg xmlns="http://www.w3.org/2000/svg"
+                            viewBox="0 0 640 640"><!--!Font Awesome Free v7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2026 Fonticons, Inc.-->
+                            <path fill="rgb(255, 255, 255)"
+                                d="M320.3 205C256.8 204.8 205.2 256.2 205 319.7C204.8 383.2 256.2 434.8 319.7 435C383.2 435.2 434.8 383.8 435 320.3C435.2 256.8 383.8 205.2 320.3 205zM319.7 245.4C360.9 245.2 394.4 278.5 394.6 319.7C394.8 360.9 361.5 394.4 320.3 394.6C279.1 394.8 245.6 361.5 245.4 320.3C245.2 279.1 278.5 245.6 319.7 245.4zM413.1 200.3C413.1 185.5 425.1 173.5 439.9 173.5C454.7 173.5 466.7 185.5 466.7 200.3C466.7 215.1 454.7 227.1 439.9 227.1C425.1 227.1 413.1 215.1 413.1 200.3zM542.8 227.5C541.1 191.6 532.9 159.8 506.6 133.6C480.4 107.4 448.6 99.2 412.7 97.4C375.7 95.3 264.8 95.3 227.8 97.4C192 99.1 160.2 107.3 133.9 133.5C107.6 159.7 99.5 191.5 97.7 227.4C95.6 264.4 95.6 375.3 97.7 412.3C99.4 448.2 107.6 480 133.9 506.2C160.2 532.4 191.9 540.6 227.8 542.4C264.8 544.5 375.7 544.5 412.7 542.4C448.6 540.7 480.4 532.5 506.6 506.2C532.8 480 541 448.2 542.8 412.3C544.9 375.3 544.9 264.5 542.8 227.5zM495 452C487.2 471.6 472.1 486.7 452.4 494.6C422.9 506.3 352.9 503.6 320.3 503.6C287.7 503.6 217.6 506.2 188.2 494.6C168.6 486.8 153.5 471.7 145.6 452C133.9 422.5 136.6 352.5 136.6 319.9C136.6 287.3 134 217.2 145.6 187.8C153.4 168.2 168.5 153.1 188.2 145.2C217.7 133.5 287.7 136.2 320.3 136.2C352.9 136.2 423 133.6 452.4 145.2C472 153 487.1 168.1 495 187.8C506.7 217.3 504 287.3 504 319.9C504 352.5 506.7 422.6 495 452z" />
+                        </svg></span>
+                    <span><svg xmlns="http://www.w3.org/2000/svg"
+                            viewBox="0 0 640 640"><!--!Font Awesome Free v7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2026 Fonticons, Inc.-->
+                            <path fill="rgb(255, 255, 255)"
+                                d="M581.7 188.1C575.5 164.4 556.9 145.8 533.4 139.5C490.9 128 320.1 128 320.1 128C320.1 128 149.3 128 106.7 139.5C83.2 145.8 64.7 164.4 58.4 188.1C47 231 47 320.4 47 320.4C47 320.4 47 409.8 58.4 452.7C64.7 476.3 83.2 494.2 106.7 500.5C149.3 512 320.1 512 320.1 512C320.1 512 490.9 512 533.5 500.5C557 494.2 575.5 476.3 581.8 452.7C593.2 409.8 593.2 320.4 593.2 320.4C593.2 320.4 593.2 231 581.8 188.1zM264.2 401.6L264.2 239.2L406.9 320.4L264.2 401.6z" />
+                        </svg></span>
+                </div>
+
+                <div id="downloadbtn">
+                    <img class=" " src="google-play.svg" alt="">
+                    <img src="app-store.svg" alt="">
+                </div>
+
+                <p class="text-light">All rights reserved. © 2026 FairMoney</p>
+            </div>
+
+            <div class="footcol2 text-light d-flex flex-column gap-1">
+                <p>Licensed By</p>
+                <div class="d-flex gap-2">
+                    <span><img src="mark.png" alt=""></span>
+                    <span class="footlogo1"><img src="cbn.png" alt=""></span>
+                </div>
+
+                <p>Deposits Insured By</p>
+                <div class="d-flex gap-2">
+                    <span><img src="mark2.png" alt=""></span>
+                    <span class="footlogo2"><img src="footndic.png" alt=""></span>
+                </div>
+            </div>
+
+            <div class="footlink">
+                <ul>
+                    <li class="fw-bold">Link</li>
+                    <li><a href="">Home</a></li>
+                    <li><a href="fairmoneybusiness.html">FairMoney Business</a></li>
+                    <li><a href="">Asset Finance</a></li>
+                    <li><a href="">Our Company</a></li>
+                    <li><a href="">Contact Us</a></li>
+                    <li><a href="">FAQs</a></li>
+                </ul>
+            </div>
+
+            <div class="footlink">
+                <ul>
+                    <li class="fw-bold">Products</li>
+                    <li><a href="">Banking</a></li>
+                    <li><a href="">Personal Loans</a></li>
+                    <li><a href="">Business Loans</a></li>
+                    <li><a href="">Savings</a></li>
+                    <li><a href="">FlexiCredit</a></li>
+                </ul>
+            </div>
+
+            <div class="footlink">
+                <ul>
+                    <li class="fw-bold">Legal & Compliance</li>
+                    <li><a href="">Terms and Conditions</a></li>
+                    <li><a href="">Privacy Policy</a></li>
+                    <li><a href="">Cookie Policy</a></li>
+                    <li><a href="">Whistleblower Policy</a></li>
+                    <li><a href="">FlexiCredit Terms and Conditions</a></li>
+                    <li><a href="">Cookie Preferences</a></li>
+                </ul>
+            </div>
+
+        </div>
+    </footer>
+</body>
+
+</html>
