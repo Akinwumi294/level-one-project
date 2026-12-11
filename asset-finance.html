@@ -56,34 +56,38 @@
             <li class="nav-item dropdown" id="business">
               <a class="nav-link " href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
                 <div class="d-flex gap-1">
-                  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" height="24px" width="24px" fill="#57A69C">
+                  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" height="24px"
+                    width="24px" fill="#57A69C">
                     <path
                       d="M4,21q-0.82,0-1.41-0.59T2,19V8Q2,7.18 2.59,6.59T4,6H8V4Q8,3.17 8.59,2.59T10,2h4q0.83,0 1.41,0.59T16,4V6h4q0.83,0 1.41,0.59Q22,7.18 22,8V19q0,0.82-0.59,1.41T20,21H4ZM10,6h4V4H10V6Zm10,9H15v2H9V15H4v4H20V15Zm-9,0h2V13H11v2ZM4,13H9V11h6v2h5V8H4v5Zm8,1Z" />
                   </svg>Business
-                </div>
-                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" height="24px" width="24px" fill="#000000">
-                  <path d="M12,15.38l-6-6l1.4-1.4L12,12.55l4.6-4.58L18,9.38l-6,6Z" />
-                </svg>
+                </div> 
+                  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" height="24px"
+                    width="24px" fill="#000000">
+                    <path d="M12,15.38l-6-6l1.4-1.4L12,12.55l4.6-4.58L18,9.38l-6,6Z" />
+                  </svg>
               </a>
-              <ul class="dropdown-menu" id="bussinessmenu">
-                <li class="first-dropdown"><a class="dropdown-item" href="#"><img src="banking.svg" alt=""
-                      class="bg-success p-2 rounded-3"><span>FairMoney-Business</span></a></li>
-                <li class="first-dropdown"><a class="dropdown-item" href="#"><img src="payment.svg" alt=""
-                      class="bg-success p-2 rounded-3"><span>Payments and POS</span></a></li>
-                <li class="first-dropdown"><a class="dropdown-item" href="#"><img src="savings.svg" alt=""
-                      class="bg-success p-2 rounded-3"><span>Business Savings</span></a></li>
-                <li class="first-dropdown"><a class="dropdown-item" href="#"><img src="about.svg" alt=""
-                      class="bg-success p-2 rounded-3"><span>About Us</span></a></li>
-                <li class="first-dropdown"><a class="dropdown-item" href="#"><img src="terms$condition.svg" alt=""
-                      class="bg-success p-2 rounded-3"><span>Terms and Condition</span></a></li>
-                <li class="first-dropdown"><a class="dropdown-item" href="#"><img src="banking.svg" alt=""
-                      class="bg-success p-2 rounded-3"><span>Business Banking</span></a></li>
-                <li class="first-dropdown"><a class="dropdown-item" href="#"><img src="business-loan.svg" alt=""
-                      class="bg-success p-2 rounded-3"><span>Business Loans</span></a></li>
-                <li class="first-dropdown"><a class="dropdown-item" href="#"><img src="blog.svg" alt=""
-                      class="bg-success p-2 rounded-3"><span>Blog</span></a></li>
-                <li class="first-dropdown"><a class="dropdown-item" href="#"><img src="help$support.svg" alt=""
-                      class="bg-success p-2 rounded-3"><span>Help and Support</span></a></li>
+              <ul class="dropdown-menu container" id="bussinessmenu">
+                <div class="grid" id="bussinessmenu-inner">
+                  <li class="first-dropdown menu-item"><a class="dropdown-item" href="#"><img src="banking.svg" alt=""
+                      class="bg-success p-1 rounded-3"><span>FairMoney-Business</span></a></li>
+                <li class="first-dropdown menu-item"><a class="dropdown-item" href="#"><img src="payment.svg" alt=""
+                      class="bg-success p-1 rounded-3"><span>Payments and POS</span></a></li>
+                <li class="first-dropdown menu-item"><a class="dropdown-item" href="#"><img src="savings.svg" alt=""
+                      class="bg-success p-1 rounded-3"><span>Business Savings</span></a></li>
+                <li class="first-dropdown menu-item"><a class="dropdown-item" href="#"><img src="about.svg" alt=""
+                      class="bg-success p-1 rounded-3"><span>About Us</span></a></li>
+                <li class="first-dropdown menu-item"><a class="dropdown-item" href="#"><img src="terms$condition.svg" alt=""
+                      class="bg-success p-1 rounded-3"><span>Terms and Condition</span></a></li>
+                <li class="first-dropdown menu-item"><a class="dropdown-item" href="#"><img src="banking.svg" alt=""
+                      class="bg-success p-1 rounded-3"><span>Business Banking</span></a></li>
+                <li class="first-dropdown menu-item"><a class="dropdown-item" href="#"><img src="business-loan.svg" alt=""
+                      class="bg-success p-1 rounded-3"><span>Business Loans</span></a></li>
+                <li class="first-dropdown menu-item"><a class="dropdown-item" href="#"><img src="blog.svg" alt=""
+                      class="bg-success p-1 rounded-3"><span>Blog</span></a></li>
+                <li class="first-dropdown menu-item"><a class="dropdown-item" href="#"><img src="help$support.svg" alt=""
+                      class="bg-success p-1 rounded-3"><span>Help and Support</span></a></li>
+                </div>
               </ul>
             </li>
 
@@ -436,87 +440,176 @@
 
   </div>
   <!-- ------------------------------------------------------------------------------------------------- -->
-  <section class="container-fluid mt-5 gap-2 thirteenpagetwo" id="sec-seven">
-    <div class="container d-flex flex-column sec-thirteen-inner p-5">
-      <div class="headlines">
-        <h1 class="fw-bolder">Frequently asked Questions</h1>
-      </div>
-    <div class="accordion accordion-flush" id="accordionFlushExample">
+
+<section class="container-fluid mt-5 thirteenpagetwo" id="sec-seven">
+
+  <div class="container d-flex flex-column sec-thirteen-inner p-5">
+
+    <div class="headlines mb-4">
+      <h1 class="fw-bolder">Frequently Asked Questions</h1>
+    </div>
+
+    <div class="accordion accordion-flush" id="faqAccordion">
+
+      <!-- QUESTION 1 -->
       <div class="accordion-item m-2">
+
         <h2 class="accordion-header">
-          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
-            data-bs-target="#flush-collapseOne" aria-expanded="false" aria-controls="flush-collapseOne ">
+          <button class="accordion-button collapsed"
+                  type="button"
+                  data-bs-toggle="collapse"
+                  data-bs-target="#faqOne"
+                  aria-expanded="false"
+                  aria-controls="faqOne">
             What vehicles can I finance with FairMoto?
           </button>
         </h2>
-        <div id="flush-collapseOne" class="accordion-collapse collapse" data-bs-parent="#accordionFlushExample">
-          <div class="accordion-body">FairMoto finances 2-wheelers (motorcycles/okada) and 3-wheelers (tricycles/keke) for commercial transportation operators. The vehicles must meet our quality and safety standards.</div>
+
+        <div id="faqOne"
+             class="accordion-collapse collapse"
+             data-bs-parent="#faqAccordion">
+
+          <div class="accordion-body">
+            FairMoto finances 2-wheelers (motorcycles/okada) and 3-wheelers (tricycles/keke) for commercial transportation operators. The vehicles must meet our quality and safety standards.
+          </div>
+
         </div>
       </div>
+
+
+      <!-- QUESTION 2 -->
       <div class="accordion-item m-2">
+
         <h2 class="accordion-header">
-          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
-            data-bs-target="#flush-collapseTwo" aria-expanded="false" aria-controls="flush-collapseTwo">
+          <button class="accordion-button collapsed"
+                  type="button"
+                  data-bs-toggle="collapse"
+                  data-bs-target="#faqTwo"
+                  aria-expanded="false"
+                  aria-controls="faqTwo">
             How much do I need for a down payment?
           </button>
         </h2>
-        <div id="flush-collapseTwo" class="accordion-collapse collapse" data-bs-parent="#accordionFlushExample">
-          <div class="accordion-body">You only need 10% of the vehicle cost as a down payment. FairMoney will finance the remaining 90%, making ownership accessible to more operators.</div>
+
+        <div id="faqTwo"
+             class="accordion-collapse collapse"
+             data-bs-parent="#faqAccordion">
+
+          <div class="accordion-body">
+            You only need 10% of the vehicle cost as a down payment. FairMoney will finance the remaining 90%, making ownership accessible to more operators.
+          </div>
+
         </div>
       </div>
 
-      <div class="accordion-item m-2">
-        <h2 class="accordion-header">
-          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
-            data-bs-target="#flush-collapseThree" aria-expanded="false" aria-controls="flush-collapseThree">
-           What are the interest rates and repayment terms?
-          </button>
-        </h2>
-        <div id="flush-collapseThree" class="accordion-collapse collapse" data-bs-parent="#accordionFlushExample">
-          <div class="accordion-body">Asset Finance comes with a 4% monthly interest rate. You can choose repayment periods of 24, 30, or 36 months depending on what works best for your business cash flow.</div>
-        </div>
-      </div>
-      
 
+      <!-- QUESTION 3 -->
       <div class="accordion-item m-2">
-        <h2 class="accordion-header">
-          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
-            data-bs-target="#flush-collapseThree" aria-expanded="false" aria-controls="flush-collapseThree">
-          Who is eligible for FairMoto?
-          </button>
-        </h2>
-        <div id="flush-collapseThree" class="accordion-collapse collapse" data-bs-parent="#accordionFlushExample">
-          <div class="accordion-body">Active keke or okada operators with proof of income from their transportation business can apply. You'll need to show your earnings and meet our credit requirements. Fill out the enquiry form above to get started.</div>
-        </div>
-      </div>
 
-      <div class="accordion-item m-2">
         <h2 class="accordion-header">
-          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
-            data-bs-target="#flush-collapseThree" aria-expanded="false" aria-controls="flush-collapseThree">
-          How do I apply for Asset Finance?
+          <button class="accordion-button collapsed"
+                  type="button"
+                  data-bs-toggle="collapse"
+                  data-bs-target="#faqThree"
+                  aria-expanded="false"
+                  aria-controls="faqThree">
+            What are the interest rates and repayment terms?
           </button>
         </h2>
-        <div id="flush-collapseThree" class="accordion-collapse collapse" data-bs-parent="#accordionFlushExample">
-          <div class="accordion-body">Asset Finance is currently processed offline. Fill out the enquiry form on this page and our team will contact you within 24-48 hours to guide you through the application process.</div>
+
+        <div id="faqThree"
+             class="accordion-collapse collapse"
+             data-bs-parent="#faqAccordion">
+
+          <div class="accordion-body">
+            Asset Finance comes with a 4% monthly interest rate. You can choose repayment periods of 24, 30, or 36 months depending on what works best for your business cash flow.
+          </div>
+
         </div>
       </div>
 
+
+      <!-- QUESTION 4 -->
       <div class="accordion-item m-2">
+
         <h2 class="accordion-header">
-          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
-            data-bs-target="#flush-collapseThree" aria-expanded="false" aria-controls="flush-collapseThree">
-           When do I own the vehicle?
+          <button class="accordion-button collapsed"
+                  type="button"
+                  data-bs-toggle="collapse"
+                  data-bs-target="#faqFour"
+                  aria-expanded="false"
+                  aria-controls="faqFour">
+            Who is eligible for FairMoto?
           </button>
         </h2>
-        <div id="flush-collapseThree" class="accordion-collapse collapse" data-bs-parent="#accordionFlushExample">
-          <div class="accordion-body">Once you complete all your monthly payments according to your financing agreement (24-36 months), the vehicle becomes fully yours with no additional fees or requirements.</div>
+
+        <div id="faqFour"
+             class="accordion-collapse collapse"
+             data-bs-parent="#faqAccordion">
+
+          <div class="accordion-body">
+            Active keke or okada operators with proof of income from their transportation business can apply. You'll need to show your earnings and meet our credit requirements. Fill out the enquiry form above to get started.
+          </div>
+
+        </div>
+      </div>
+
+
+      <!-- QUESTION 5 -->
+      <div class="accordion-item m-2">
+
+        <h2 class="accordion-header">
+          <button class="accordion-button collapsed"
+                  type="button"
+                  data-bs-toggle="collapse"
+                  data-bs-target="#faqFive"
+                  aria-expanded="false"
+                  aria-controls="faqFive">
+            How do I apply for Asset Finance?
+          </button>
+        </h2>
+
+        <div id="faqFive"
+             class="accordion-collapse collapse"
+             data-bs-parent="#faqAccordion">
+
+          <div class="accordion-body">
+            Asset Finance is currently processed offline. Fill out the enquiry form on this page and our team will contact you within 24-48 hours to guide you through the application process.
+          </div>
+
+        </div>
+      </div>
+
+
+      <!-- QUESTION 6 -->
+      <div class="accordion-item m-2">
+
+        <h2 class="accordion-header">
+          <button class="accordion-button collapsed"
+                  type="button"
+                  data-bs-toggle="collapse"
+                  data-bs-target="#faqSix"
+                  aria-expanded="false"
+                  aria-controls="faqSix">
+            When do I own the vehicle?
+          </button>
+        </h2>
+
+        <div id="faqSix"
+             class="accordion-collapse collapse"
+             data-bs-parent="#faqAccordion">
+
+          <div class="accordion-body">
+            Once you complete all your monthly payments according to your financing agreement (24-36 months), the vehicle becomes fully yours with no additional fees or requirements.
+          </div>
+
         </div>
       </div>
 
     </div>
-    </div>
-  </section>  
+  </div>
+</section>
+
 
   <!-- --------------------------------------------------------------------------------------------------------------- -->
 

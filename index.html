@@ -67,25 +67,27 @@
                     <path d="M12,15.38l-6-6l1.4-1.4L12,12.55l4.6-4.58L18,9.38l-6,6Z" />
                   </svg>
               </a>
-              <ul class="dropdown-menu" id="bussinessmenu">
-                <li class="first-dropdown"><a class="dropdown-item" href="#"><img src="banking.svg" alt=""
-                      class="bg-success p-2 rounded-3"><span>FairMoney-Business</span></a></li>
-                <li class="first-dropdown"><a class="dropdown-item" href="#"><img src="payment.svg" alt=""
-                      class="bg-success p-2 rounded-3"><span>Payments and POS</span></a></li>
-                <li class="first-dropdown"><a class="dropdown-item" href="#"><img src="savings.svg" alt=""
-                      class="bg-success p-2 rounded-3"><span>Business Savings</span></a></li>
-                <li class="first-dropdown"><a class="dropdown-item" href="#"><img src="about.svg" alt=""
-                      class="bg-success p-2 rounded-3"><span>About Us</span></a></li>
-                <li class="first-dropdown"><a class="dropdown-item" href="#"><img src="terms$condition.svg" alt=""
-                      class="bg-success p-2 rounded-3"><span>Terms and Condition</span></a></li>
-                <li class="first-dropdown"><a class="dropdown-item" href="#"><img src="banking.svg" alt=""
-                      class="bg-success p-2 rounded-3"><span>Business Banking</span></a></li>
-                <li class="first-dropdown"><a class="dropdown-item" href="#"><img src="business-loan.svg" alt=""
-                      class="bg-success p-2 rounded-3"><span>Business Loans</span></a></li>
-                <li class="first-dropdown"><a class="dropdown-item" href="#"><img src="blog.svg" alt=""
-                      class="bg-success p-2 rounded-3"><span>Blog</span></a></li>
-                <li class="first-dropdown"><a class="dropdown-item" href="#"><img src="help$support.svg" alt=""
-                      class="bg-success p-2 rounded-3"><span>Help and Support</span></a></li>
+              <ul class="dropdown-menu container" id="bussinessmenu">
+                <div class="grid" id="bussinessmenu-inner">
+                  <li class="first-dropdown menu-item"><a class="dropdown-item" href="#"><img src="banking.svg" alt=""
+                      class="bg-success p-1 rounded-3"><span>FairMoney-Business</span></a></li>
+                <li class="first-dropdown menu-item"><a class="dropdown-item" href="#"><img src="payment.svg" alt=""
+                      class="bg-success p-1 rounded-3"><span>Payments and POS</span></a></li>
+                <li class="first-dropdown menu-item"><a class="dropdown-item" href="#"><img src="savings.svg" alt=""
+                      class="bg-success p-1 rounded-3"><span>Business Savings</span></a></li>
+                <li class="first-dropdown menu-item"><a class="dropdown-item" href="#"><img src="about.svg" alt=""
+                      class="bg-success p-1 rounded-3"><span>About Us</span></a></li>
+                <li class="first-dropdown menu-item"><a class="dropdown-item" href="#"><img src="terms$condition.svg" alt=""
+                      class="bg-success p-1 rounded-3"><span>Terms and Condition</span></a></li>
+                <li class="first-dropdown menu-item"><a class="dropdown-item" href="#"><img src="banking.svg" alt=""
+                      class="bg-success p-1 rounded-3"><span>Business Banking</span></a></li>
+                <li class="first-dropdown menu-item"><a class="dropdown-item" href="#"><img src="business-loan.svg" alt=""
+                      class="bg-success p-1 rounded-3"><span>Business Loans</span></a></li>
+                <li class="first-dropdown menu-item"><a class="dropdown-item" href="#"><img src="blog.svg" alt=""
+                      class="bg-success p-1 rounded-3"><span>Blog</span></a></li>
+                <li class="first-dropdown menu-item"><a class="dropdown-item" href="#"><img src="help$support.svg" alt=""
+                      class="bg-success p-1 rounded-3"><span>Help and Support</span></a></li>
+                </div>
               </ul>
             </li>
 
@@ -116,8 +118,6 @@
       </div>
     </nav>
 
-
-
   </div>
   <!-- ---------------------------------------------------------------------------------------------------------------- -->
 
@@ -141,7 +141,7 @@
   <section class="container d-flex flex-column mt-5 gap-2" id="sec-two">
 
     <div class="container-fluid d-flex flex-column gap-2 p-3" id="sec-two-inner">
-      <div class="">
+      <div class="hero-img">
         <img src="hero-home.webp" alt="" class="rounded-5 img-fluid">
       </div>
 
@@ -197,56 +197,64 @@
     </div>
   </section>
   <!-- --------------------------------------------------------------------------------------- -->
-  <section class="container d-flex justify-content-center w-100 mt-5 gap-2" id="sec-four">
 
-
-<div class="container-fluid mt-5" id="sec-four-inner">
+<section class="container-fluid my-5 px-3 px-lg-5" id="sec-four">
 
     <div id="cardCarousel"
          class="carousel slide"
          data-bs-ride="carousel"
-         data-bs-interval="3000">
+         data-bs-interval="3000"
+         data-bs-touch="false">
 
         <div class="carousel-inner">
 
             <!-- SLIDE 1 -->
-            <div class="carousel-item active" id="firstcarousel">
-                <div class="d-flex justify-content-center gap-3" id="insidefirst">
+            <div class="carousel-item active">
 
-                    <div id="cardid" class="card flex-shrink-0 border-0"
+                <div class="d-flex flex-nowrap flex-lg-nowrap justify-content-lg-center gap-3 overflow-auto px-2">
+
+                    <!-- CARD 1 -->
+                    <div class="card border-0 rounded-4 flex-shrink-0"
                          style="width:300px; height:500px; background-image:url('card-banking-B0.png'); background-size:cover; background-position:center;">
-                         <div class="d-flex flex-column position-absolute bottom-0 p-3 text-light">
-                          <h2 class="fw-bolder">Great Banking</h2>
-                          <p>Send and receive money, pay bills, and manage your account easily with a smart current account.</p>
-                          <p>Learn More</p>
-                         </div>
+
+                        <div class="position-absolute bottom-0 p-3 text-white w-100">
+                            <h2 class="fw-bold">Great Banking</h2>
+                            <p>Send and receive money, pay bills, and manage your account easily with a smart current account.</p>
+                            <a href="#" class="text-white text-decoration-none fw-bold">Learn More →</a>
+                        </div>
                     </div>
 
-                    <div class="card flex-shrink-0 border-0"
+                    <!-- CARD 2 -->
+                    <div class="card border-0 rounded-4 flex-shrink-0"
                          style="width:300px; height:500px; background-image:url('card-loans.png'); background-size:cover; background-position:center;">
-                         <div class="d-flex flex-column position-absolute bottom-0 p-3 text-light">
-                          <h2 class="fw-bolder">Seamless Loans</h2>
-                          <p>Get fast access to personal loans with flexible repayment options, right when you need it.</p>
-                          <p>Learn More</p>
-                         </div>
+
+                        <div class="position-absolute bottom-0 p-3 text-white w-100">
+                            <h2 class="fw-bold">Seamless Loans</h2>
+                            <p>Get fast access to personal loans with flexible repayment options, right when you need it.</p>
+                            <a href="#" class="text-white text-decoration-none fw-bold">Learn More →</a>
+                        </div>
                     </div>
 
-                    <div class="card flex-shrink-0 border-0"
+                    <!-- CARD 3 -->
+                    <div class="card border-0 rounded-4 flex-shrink-0"
                          style="width:300px; height:500px; background-image:url('consumer-loan.webp'); background-size:cover; background-position:center;">
-                         <div class="d-flex flex-column position-absolute bottom-0 p-3 text-light">
-                          <h2 class="fw-bolder">Consumer Loans</h2>
-                          <p>Borrow up to ₦10 million against your salary, with no collateral and repayments spread over up to 12 months.</p>
-                          <p>Learn More</p>
-                         </div>
+
+                        <div class="position-absolute bottom-0 p-3 text-white w-100">
+                            <h2 class="fw-bold">Consumer Loans</h2>
+                            <p>Borrow up to ₦10 million against your salary, with no collateral and repayments spread over up to 12 months.</p>
+                            <a href="#" class="text-white text-decoration-none fw-bold">Learn More →</a>
+                        </div>
                     </div>
 
-                    <div class="card flex-shrink-0 border-0"
+                    <!-- CARD 4 -->
+                    <div class="card border-0 rounded-4 flex-shrink-0"
                          style="width:300px; height:500px; background-image:url('card-savings.png'); background-size:cover; background-position:center;">
-                         <div class="d-flex flex-column position-absolute bottom-0 p-3 text-light">
-                          <h2 class="fw-bolder">Easy Savings</h2>
-                          <p>Grow your money with high-interest savings designed around your goals.</p>
-                          <p>Learn More</p>
-                         </div>
+
+                        <div class="position-absolute bottom-0 p-3 text-white w-100">
+                            <h2 class="fw-bold">Easy Savings</h2>
+                            <p>Grow your money with high-interest savings designed around your goals.</p>
+                            <a href="#" class="text-white text-decoration-none fw-bold">Learn More →</a>
+                        </div>
                     </div>
 
                 </div>
@@ -254,65 +262,69 @@
 
             <!-- SLIDE 2 -->
             <div class="carousel-item">
-                <div class="d-flex justify-content-center gap-3">
 
-                    <div class="card flex-shrink-0 border-0"
+                <div class="d-flex flex-nowrap justify-content-lg-center gap-3 overflow-auto px-2">
+
+                    <!-- CARD 5 -->
+                    <div class="card border-0 rounded-4 flex-shrink-0"
                          style="width:300px; height:500px; background-image:url('card-flexicredit.png'); background-size:cover; background-position:center;">
-                          <div class="d-flex flex-column position-absolute bottom-0 p-3 text-light">
-                          <h2 class="fw-bolder">Flexible Credit</h2>
-                          <p>Access a flexible credit line and pay interest only on what you use.</p>
-                          <p>Learn More</p>
-                         </div>
+
+                        <div class="position-absolute bottom-0 p-3 text-white w-100">
+                            <h2 class="fw-bold">Flexible Credit</h2>
+                            <p>Access a flexible credit line and pay interest only on what you use.</p>
+                            <a href="#" class="text-white text-decoration-none fw-bold">Learn More →</a>
+                        </div>
                     </div>
 
-                    <div class="card flex-shrink-0 border-0"
+                    <!-- CARD 6 -->
+                    <div class="card border-0 rounded-4 flex-shrink-0"
                          style="width:300px; height:500px; background-image:url('card-cards-DRgo76C9.png'); background-size:cover; background-position:center;">
-                         <div class="d-flex flex-column position-absolute bottom-0 p-3 text-light">
-                          <h2 class="fw-bolder">Cards</h2>
-                          <p>Pay online, in store, or withdraw cash anywhere with your FairMoney card.</p>
-                          <p>Learn More</p>
-                         </div>
+
+                        <div class="position-absolute bottom-0 p-3 text-white w-100">
+                            <h2 class="fw-bold">Cards</h2>
+                            <p>Pay online, in store, or withdraw cash anywhere with your FairMoney card.</p>
+                            <a href="#" class="text-white text-decoration-none fw-bold">Learn More →</a>
+                        </div>
                     </div>
 
-                    <div class="card flex-shrink-0 border-0"
+                    <!-- CARD 7 -->
+                    <div class="card border-0 rounded-4 flex-shrink-0"
                          style="width:300px; height:500px; background-image:url('card-bills-b.png'); background-size:cover; background-position:center;">
-                         <div class="d-flex flex-column position-absolute bottom-0 p-3 text-light">
-                          <h2 class="fw-bolder">Bill Payments</h2>
-                          <p>Pay bills in seconds and earn cashback on every transaction.</p>
-                          <p>Learn More</p>
-                         </div>
+
+                        <div class="position-absolute bottom-0 p-3 text-white w-100">
+                            <h2 class="fw-bold">Bill Payments</h2>
+                            <p>Pay bills in seconds and earn cashback on every transaction.</p>
+                            <a href="#" class="text-white text-decoration-none fw-bold">Learn More →</a>
+                        </div>
                     </div>
 
                 </div>
             </div>
 
-            
-
         </div>
 
-        <!-- PREVIOUS BUTTON -->
-        <button class="carousel-control-prev"
+        <!-- PREVIOUS -->
+        <button class="carousel-control-prev d-none d-md-flex"
                 type="button"
                 data-bs-target="#cardCarousel"
                 data-bs-slide="prev">
 
-            <span class="carousel-control-prev-icon bg-dark rounded"></span>
+            <span class="carousel-control-prev-icon bg-dark rounded-circle p-3"></span>
         </button>
 
-        <!-- NEXT BUTTON -->
-        <button class="carousel-control-next"
+        <!-- NEXT -->
+        <button class="carousel-control-next d-none d-md-flex"
                 type="button"
                 data-bs-target="#cardCarousel"
                 data-bs-slide="next">
 
-            <span class="carousel-control-next-icon bg-dark rounded"></span>
+            <span class="carousel-control-next-icon bg-dark rounded-circle p-3"></span>
         </button>
 
     </div>
 
-</div>
-
 </section>
+
   <!-- -------------------------------------------------------------------------------------------- -->
 
   <section class="container  mt-5 gap-2" id="sec-one sec-five">
@@ -369,7 +381,224 @@
     </div>
   </section>
   <!-- ----------------------------------------------------------------------------------------- -->
-  <div class="container mt-5 gap-2" id="sec-seven">
+
+
+<section class="sec-seven py-5">
+
+  <div class="container">
+
+    <div class="text-center mb-5">
+      <h2>What Our Customers Say</h2>
+      <p>Hear from people who use FairMoney.</p>
+    </div>
+
+    <!-- LARGE SCREENS: 3 CARDS PER SLIDE -->
+    <div id="testimonialDesktopCarousel"
+         class="carousel slide d-none d-lg-block"
+         data-bs-ride="carousel">
+
+      <div class="carousel-inner">
+
+        <!-- DESKTOP SLIDE 1 -->
+        <div class="carousel-item active">
+          <div class="row g-4">
+
+            <div class="col-lg-4">
+              <div class="card h-100 p-4">
+                <img src="sarah.jpg" class="rounded-circle mb-3"
+                     width="60" height="60" alt="Sarah">
+                <h5>Sarah</h5>
+                <p class="text-muted">@sarah</p>
+                <p>The peace of mind I get from the security features of @FairMoney is priceless. I can manage my finances with confidence, knowing my data is protected.</p>
+              </div>
+            </div>
+
+            <div class="col-lg-4">
+              <div class="card h-100 p-4">
+                <img src="testimonial-2.jpg" class="rounded-circle mb-3"
+                     width="60" height="60" alt="Daniel">
+                <h5>Daniel</h5>
+                <p class="text-muted">@danosonuga</p>
+                <p>@FairMoney made my life a whole lot better. I am able to easily budget, save for future expenses and also invest in assets I am interested in. Truly a lifesaver.</p>
+              </div>
+            </div>
+
+            <div class="col-lg-4">
+              <div class="card h-100 p-4">
+                <img src="chuka.jpg" class="rounded-circle mb-3"
+                     width="60" height="60" alt="Chuka">
+                <h5>Chuka</h5>
+                <p class="text-muted">@Chucks007</p>
+                <p>Managing international transfers has never been easier. With @FairMoney, I can send money abroad quickly and securely, without the usual hassle.</p>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- DESKTOP SLIDE 2 -->
+        <div class="carousel-item">
+          <div class="row g-4">
+
+            <div class="col-lg-4">
+              <div class="card h-100 p-4">
+                <img src="amaka.jpg" class="rounded-circle mb-3"
+                     width="60" height="60" alt="Amaka">
+                <h5>Amaka</h5>
+                <p class="text-muted">@Amaka_ng</p>
+                <p>Customer support is always available and responsive. They helped me resolve my issue within minutes. I have a question and they respond in no time!</p>
+              </div>
+            </div>
+
+            <div class="col-lg-4">
+              <div class="card h-100 p-4">
+                <img src="michael.jpg" class="rounded-circle mb-3"
+                     width="60" height="60" alt="Michael">
+                <h5>Michael</h5>
+                <p class="text-muted">@michael_afolabi</p>
+                <p>I got my salary loan approved in less than 24 hours. The process with @FairMoney was incredibly smooth and stress-free!</p>
+              </div>
+            </div>
+
+            <div class="col-lg-4">
+              <div class="card h-100 p-4">
+                <img src="testimonial-2.jpg" class="rounded-circle mb-3"
+                     width="60" height="60" alt="Grace">
+                <h5>Grace</h5>
+                <p class="text-muted">@grace_nwankwo</p>
+                <p>FairTarget helped me save for my daughter's school fees. The interest rate @FairMoney offers is simply amazing!</p>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+
+      <!-- DESKTOP CONTROLS -->
+      <button class="carousel-control-prev"
+              type="button"
+              data-bs-target="#testimonialDesktopCarousel"
+              data-bs-slide="prev">
+        <span class="carousel-control-prev-icon bg-dark rounded-circle"
+              aria-hidden="true"></span>
+        <span class="visually-hidden">Previous</span>
+      </button>
+
+      <button class="carousel-control-next"
+              type="button"
+              data-bs-target="#testimonialDesktopCarousel"
+              data-bs-slide="next">
+        <span class="carousel-control-next-icon bg-dark rounded-circle"
+              aria-hidden="true"></span>
+        <span class="visually-hidden">Next</span>
+      </button>
+
+    </div>
+
+
+    <!-- SMALL AND MEDIUM SCREENS: 1 CARD PER SLIDE -->
+    <div id="testimonialMobileCarousel"
+         class="carousel slide d-lg-none"
+         data-bs-ride="carousel">
+
+      <div class="carousel-inner">
+
+        <div class="carousel-item active">
+          <div class="card p-4">
+            <img src="sarah.jpg" class="rounded-circle mb-3"
+                 width="60" height="60" alt="Sarah">
+            <h5>Sarah</h5>
+            <p class="text-muted">@sarah</p>
+            <p>The peace of mind I get from the security features of @FairMoney is priceless. I can manage my finances with confidence, knowing my data is protected.</p>
+          </div>
+        </div>
+
+        <div class="carousel-item">
+          <div class="card p-4">
+            <img src="testimonial-2.jpg" class="rounded-circle mb-3"
+                 width="60" height="60" alt="Daniel">
+            <h5>Daniel</h5>
+            <p class="text-muted">@danosonuga</p>
+            <p>@FairMoney made my life a whole lot better. I am able to easily budget, save for future expenses and also invest in assets I am interested in. Truly a lifesaver.</p>
+          </div>
+        </div>
+
+        <div class="carousel-item">
+          <div class="card p-4">
+            <img src="chuka.jpg" class="rounded-circle mb-3"
+                 width="60" height="60" alt="Chuka">
+            <h5>Chuka</h5>
+            <p class="text-muted">@Chucks007</p>
+            <p>Managing international transfers has never been easier. With @FairMoney, I can send money abroad quickly and securely, without the usual hassle.</p>
+          </div>
+        </div>
+
+        <div class="carousel-item">
+          <div class="card p-4">
+            <img src="amaka.jpg" class="rounded-circle mb-3"
+                 width="60" height="60" alt="Amaka">
+            <h5>Amaka</h5>
+            <p class="text-muted">@Amaka_ng</p>
+            <p>Customer support is always available and responsive. They helped me resolve my issue within minutes. I have a question and they respond in no time!</p>
+          </div>
+        </div>
+
+        <div class="carousel-item">
+          <div class="card p-4">
+            <img src="michael.jpg" class="rounded-circle mb-3"
+                 width="60" height="60" alt="Michael">
+            <h5>Michael</h5>
+            <p class="text-muted">@michael_afolabi</p>
+            <p>I got my salary loan approved in less than 24 hours. The process with @FairMoney was incredibly smooth and stress-free!</p>
+          </div>
+        </div>
+
+        <div class="carousel-item">
+          <div class="card p-4">
+            <img src="testimonial-2.jpg" class="rounded-circle mb-3"
+                 width="60" height="60" alt="Grace">
+            <h5>Grace</h5>
+            <p class="text-muted">@grace_nwankwo</p>
+            <p>FairTarget helped me save for my daughter's school fees. The interest rate @FairMoney offers is simply amazing!</p>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- MOBILE CONTROLS -->
+      <button class="carousel-control-prev"
+              type="button"
+              data-bs-target="#testimonialMobileCarousel"
+              data-bs-slide="prev">
+        <span class="carousel-control-prev-icon bg-dark rounded-circle"
+              aria-hidden="true"></span>
+        <span class="visually-hidden">Previous</span>
+      </button>
+
+      <button class="carousel-control-next"
+              type="button"
+              data-bs-target="#testimonialMobileCarousel"
+              data-bs-slide="next">
+        <span class="carousel-control-next-icon bg-dark rounded-circle"
+              aria-hidden="true"></span>
+        <span class="visually-hidden">Next</span>
+      </button>
+
+    </div>
+
+  </div>
+</section>
+
+
+
+
+
+
+
+
+
+  <!-- <div class="container mt-5 gap-2" id="sec-seven">
 
     <div class="sec-seven-inner">
       <h1 class="text-center mb-4 fw-bold">Join 10M+ Nigerians who trust us</h1>
@@ -378,7 +607,6 @@
 
       <div class="carousel-inner" id="innercaro">
 
-        <!-- First Slide -->
         <div class="carousel-item active" id="caroitem">
           <div class="row g-3" id="carorow">
 
@@ -433,7 +661,6 @@
           </div>
         </div>
 
-        <!-- Second Slide -->
         <div class="carousel-item" id="caroitem2">
           <div class="row g-3" id="carorow2">
 
@@ -492,7 +719,6 @@
 
       </div>
 
-      <!-- PREVIOUS BUTTON -->
         <button class="carousel-control-prev"
                 type="button"
                 data-bs-target="#cardCarousel"
@@ -501,7 +727,6 @@
             <span class="carousel-control-prev-icon bg-dark rounded"></span>
         </button>
 
-        <!-- NEXT BUTTON -->
         <button class="carousel-control-next"
                 type="button"
                 data-bs-target="#cardCarousel"
@@ -513,7 +738,7 @@
     </div>
     </div>
 
-  </div>
+  </div> -->
 
   <!-- --------------------------------------------------------------------------------------------------------------- -->
   <section class="container d-flex flex-column align-items-center mt-5 gap-2 sec-eight " id="sec-one sec-five">

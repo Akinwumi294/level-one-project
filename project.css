@@ -80,8 +80,10 @@
                       gap: 20px;
                     }
                      #bussinessmenu{
-                        width: 300px;
-                        height: 100vh;
+                        width: 600px;
+                        /* display: grid;
+                        grid-template-columns: 1fr 1fr; */
+                        /* height: 70vh; */
                         /* 
                         display: flex;
                         flex-wrap: wrap;
@@ -90,6 +92,10 @@
                         a{
                             
                         }
+                       }
+                       #bussinessmenu-inner{
+                        display: grid;
+                        grid-template-columns: 1fr 1fr;
                        }
                     }
                     
@@ -147,6 +153,27 @@
     }
 }
 /* ----------------------------------------------nav media query-------------------------------------- */
+@media (max-width: 1030px) {
+    #navcontainer{
+        #mynav{
+            .container-fluid{
+        .navbar-collapse{
+            #perbus{
+                #business{
+                    #bussinessmenu{
+                        width: 250px;
+                        overflow-y: auto;
+                        #bussinessmenu-inner{
+                            display: block;
+                        }
+                    }
+                }
+            }
+        }
+    }
+        }
+    }
+}
 @media (max-width:991.2px) {
     #navcontainer{
         #mynav{
@@ -245,6 +272,7 @@
         #downloads{
             width: 100%;
     }
+    
     }
     
 }
@@ -423,48 +451,7 @@
 }
 }
 /* ----------------------------------------------------------------------------------------------- */
-#sec-seven{
-    .sec-seven-inner{
-        padding: 20px;
-        #cardCarousel{
-        #innercaro{
-            #caroitem{
-                #carorow{
-                    #carocardparent{
-                        /* box-shadow: 1px 1px 7px rgb(198, 196, 196); */
-                        #carocard{
-                            height: 200px;
-                            #imgbox{
-                                img{
-                                width: 50px;
-                                border-radius: 50%;
-                            }
-                            }
-                        }
-                    }
-                }
-        }
-        #caroitem2{
-            #carorow2{
-                #carocardparent{
-                        #carocard{
-                            height: 200px;
-                            #imgbox{
-                                img{
-                                width: 50px;
-                                border-radius: 50%;
-                            }
-                            }
-                        }
-                    }
-            }
-        }
 
-        }
-        
-    }
-    }
-}
 /* --------------------------------------------------------------------------------------- */
 .sec-eight{
     background-color:rgba(244, 251, 249, 0.668);
@@ -954,6 +941,9 @@ footer{
 /* ------------------------------------------------------------------------------------------------------------------------------------------------------- */
 /* ------------------------------------------------------------------------------------------------------------------------------------------------------- */
 /* ----------------------------------------------------------------Banking-------------------------------------------------------------------------------- */
+.banking{
+    background-image: url(Dark\ Wavy\ Minimalist\ Wallpaper.png);
+}
 .outbanknav{
     margin-top: 0;
     #banknav{
@@ -974,16 +964,15 @@ footer{
     }
 }
 
-/* ------------------------------------------------------------------------------------------------------------------------------------ */
+/* ----------------------------------------------------------------------------------------------------- */
  .bankpagetwo{
     color: white;
     #bothsides{
-        margin-top: 100px;
         width: 100%;
         #details{
             width: 50%;
             h2{
-                font-size: 50px;
+                font-size: 55px;
                 font-weight: bold;
             }
         }
@@ -1181,6 +1170,9 @@ footer{
 /* ------------------------------------------------------------------------------------------------------------------------------------------------------- */
 /* ------------------------------------------------------------------------------------------------------------------------------------------------------- */
 /* ----------------------------------------------------------------Savings-------------------------------------------------------------------------------- */
+header{
+    background-image: url(Flowing\ Blue\ Wave\ Abstract.png);
+}
 .savingspagetwo{
     #bothsides{   
     #details{
