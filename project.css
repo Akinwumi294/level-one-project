@@ -1014,6 +1014,22 @@ footer{
                 font-size: 20px;
             }
         }
+        #firstcarousel{
+            width: 100%;          
+        }
+
+    }
+}
+/* ----------------------------------------------------------------------------------------------------------------------- */
+@media (max-width:991.2px) {
+    .bank-two{
+        #bank-two-inner{
+            #firstcarousel{
+                #insidefirst{
+                     overflow-x: hidden;
+                }
+            }
+        }
     }
 }
 /* ----------------------------------------------------------------------------------------------------------------------- */
@@ -1036,6 +1052,10 @@ footer{
             }
             
         }
+        #firstcarousel{
+            width: 100%;          
+        }
+
     }
 }
 /* ------------------------------------------------------------------------------------------------------------------- */
@@ -1056,6 +1076,11 @@ footer{
                 }
             }
             
+        }
+        #firstcarousel{
+            #insidefirst{
+                     overflow-x: hidden;
+                }
         }
     }
 }
@@ -1174,63 +1199,41 @@ header{
     background-image: url(Flowing\ Blue\ Wave\ Abstract.png);
 }
 .savingspagetwo{
-    #bothsides{   
     #details{
+        width: 50%;
         color: white;
         h2{
             font-size: 70px;
             font-weight: bolder;
         }
     }
+    .savingimg{
+        width: 50%;
     }
 }
 /* --------------------------------------------------------------------------------------------------------------------- */
-@media (max-width:1148px) {
-    .savingspagetwo{
-    #bothsides{
-        #details{
-            h2{
-                font-size: 60px;
-            }
-        }
-        img{
-            width: 100%;
 
-        }
-    }
- }
-}
 
 @media (max-width:1075px) {
     .savingspagetwo{
-    #bothsides{
-        padding: 20px;
         #details{
             h2{
                 font-size: 50px;
             }
         }
-        img{
-            width: 100%;
-
-        }
-    }
  }
 }
 @media (max-width:991.2px) {
     .savingspagetwo{
-    #bothsides{
         #details{
             width: 100%;
             button{
                 width: 100% !important;
             }
         }
-        img{
+        .savingimg{
             width: 100%;
-
         }
-    }
  }
 }
 /* ----------------------------------------------------------------------------------------------------------------------- */
